@@ -5,7 +5,7 @@ using SocialCareerNetwork.DomainModels;
 namespace SocialCareerNetwork.DataStructures
 {
     /// <summary>
-    /// Kahn algoritması sonucu üretilen FIFO öğrenim kuyruğunu ve adım adım In-Degree günlüğünü taşır.
+    /// Kahn algoritması sonucu üretilen FIFO öğrenim kuyruğunu ve özet yol bilgisini taşır.
     /// </summary>
     public class KahnRoadmapResult
     {
@@ -15,7 +15,7 @@ namespace SocialCareerNetwork.DataStructures
     }
 
     /// <summary>
-    /// 10 genişletilmiş uzmanlık alanlı ve ara ders basamaklı Yönlü Döngüsüz Graf (DAG) yapısı.
+    /// 10 uzmanlık alanlı ve pedagojik katmanlı (Tier 0 -> Tier 3) Yönlü Döngüsüz Graf (DAG) yapısı.
     /// </summary>
     public class SkillDAG
     {
@@ -70,15 +70,14 @@ namespace SocialCareerNetwork.DataStructures
         }
 
         /// <summary>
-        /// Seçilen hedef uzmanlık alanına ulaşmak için gereken tüm ön koşul derslerini geriye doğru izler,
-        /// ilgili alt-graf üzerinde Kahn Algoritmasını çalıştırır ve dersleri CustomQueue (FIFO) içine Enqueue eder.
+        /// Seçilen hedef uzmanlık alanına ulaşmak için gereken ön koşul alt-grafını çıkarır,
+        /// Kahn Algoritması ile Tier 0 -> Tier 1 -> Tier 2 -> Tier 3 sırasında çözer ve CustomQueue (FIFO) içine aktarır.
         /// </summary>
         public KahnRoadmapResult BuildRoadmapForSpecialization(string targetSkillIdOrSector, out CustomQueue<SkillNode> learningQueue)
         {
             KahnRoadmapResult result = new KahnRoadmapResult();
             learningQueue = new CustomQueue<SkillNode>(_registry.Count);
 
-            // Hedef düğümü SkillId veya Sector adına göre bul
             SkillNode? targetNode = null;
             for (int i = 0; i < _registry.Count; i++)
             {
@@ -91,7 +90,6 @@ namespace SocialCareerNetwork.DataStructures
                 }
             }
 
-            // Hedef belirtilmediyse tüm DAG düğümlerini kapsa
             HashSet<string> requiredIds = new HashSet<string>();
             if (targetNode != null)
             {
@@ -127,25 +125,26 @@ namespace SocialCareerNetwork.DataStructures
                 }
             }
 
-            // In-Degree == 0 olan kök dersleri başlangıç kuyruğuna ekle
-            CustomQueue<SkillNode> zeroQueue = new CustomQueue<SkillNode>(requiredIds.Count);
+            // In-Degree == 0 olan kök dersleri Tier seviyesine göre sıralı olarak hazır listeye ekle
+            List<SkillNode> readyList = new List<SkillNode>(requiredIds.Count);
             for (int i = 0; i < _registry.Count; i++)
             {
                 SkillNode node = _registry[i];
                 if (requiredIds.Contains(node.SkillId) && subInDegree[node.SkillId] == 0)
                 {
-                    zeroQueue.Enqueue(node);
-                    result.TraceSteps.Add($"[INIT] Kök Ders (In-Degree=0): {node.SkillId} - {node.SkillName} -> Kuyruğa eklendi.");
+                    InsertSortedByTier(readyList, node);
                 }
             }
 
             int step = 1;
-            while (!zeroQueue.IsEmpty)
+            while (readyList.Count > 0)
             {
-                SkillNode current = zeroQueue.Dequeue();
+                SkillNode current = readyList[0];
+                readyList.RemoveAt(0);
+
                 learningQueue.Enqueue(current);
                 result.OrderedQueueSteps.Add(current);
-                result.TraceSteps.Add($"Adım {step++}: Dequeue({current.SkillId}) -> '{current.SkillName}' Öğrenim Kuyruğuna Enqueue edildi.");
+                result.TraceSteps.Add($"{step++}. Ders: {current.SkillName} ({current.Sector})");
 
                 for (int i = 0; i < current.Dependencies.Count; i++)
                 {
@@ -158,8 +157,7 @@ namespace SocialCareerNetwork.DataStructures
                     subInDegree[nextSkill.SkillId]--;
                     if (subInDegree[nextSkill.SkillId] == 0)
                     {
-                        zeroQueue.Enqueue(nextSkill);
-                        result.TraceSteps.Add($"   ↳ Ön koşul tamamlandı: {nextSkill.SkillId} ({nextSkill.SkillName}) In-Degree=0 oldu.");
+                        InsertSortedByTier(readyList, nextSkill);
                     }
                 }
             }
@@ -170,6 +168,20 @@ namespace SocialCareerNetwork.DataStructures
             }
 
             return result;
+        }
+
+        private void InsertSortedByTier(List<SkillNode> list, SkillNode item)
+        {
+            int insertIndex = list.Count;
+            for (int i = 0; i < list.Count; i++)
+            {
+                if (item.Tier < list[i].Tier)
+                {
+                    insertIndex = i;
+                    break;
+                }
+            }
+            list.Insert(insertIndex, item);
         }
 
         private void CollectPrerequisitesBackward(SkillNode node, HashSet<string> collected)

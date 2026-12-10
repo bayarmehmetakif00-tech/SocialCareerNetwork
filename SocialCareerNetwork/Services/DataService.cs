@@ -8,10 +8,6 @@ using SocialCareerNetwork.DomainModels;
 
 namespace SocialCareerNetwork.Services
 {
-    /// <summary>
-    /// Modül 1 (50 Kişilik Çekirdek Ağ), Modül 2 (250 Kişilik Geniş Ağ), Modül 3 (Yetenek DAG & FIFO Kuyruk)
-    /// ve Modül 4 (LIFO İstek Yığıtı) katmanlarını birbirinden tamamen izole biçimde yöneten veri servisi.
-    /// </summary>
     public class DataService
     {
         private readonly string _dataDirectory;
@@ -28,7 +24,7 @@ namespace SocialCareerNetwork.Services
         // MODÜL 1: 50 Kişilik Çekirdek Ağ (Yönsüz Graf)
         public CustomGraph CoreGraph50 { get; } = new CustomGraph();
 
-        // MODÜL 2: 250 Kişilik Geniş Ağ (Tamamen İzole Benchmark Kümesi)
+        // MODÜL 2: 250 Kişilik Benzersiz Geniş Ağ (Tamamen İzole Benchmark Kümesi)
         public UserNode[] WideUsers250 { get; private set; } = Array.Empty<UserNode>();
         public CustomTrie WideTrie250 { get; } = new CustomTrie();
         public MergeSortAlgorithm MergeSorter { get; } = new MergeSortAlgorithm();
@@ -42,7 +38,7 @@ namespace SocialCareerNetwork.Services
         public int CompletedRoadmapStepsCount { get; private set; } = 0;
         public string ActiveTargetSpecialization { get; private set; } = "Henüz Seçilmedi";
 
-        // MODÜL 4: LIFO İstek Yığıtı
+        // MODÜL 4: LIFO İstek Yığıtı (Sabit Hedef: Mehmet Yılmaz)
         public RequestService Requests { get; } = new RequestService();
 
         public DataService(string contentRootPath)
@@ -60,9 +56,6 @@ namespace SocialCareerNetwork.Services
             FullMemoryReset();
         }
 
-        /// <summary>
-        /// Bellek üzerindeki tüm yapıları sıfırlar, geçmişi temizler ve JSON dosyalarından başlangıç durumunu yükler.
-        /// </summary>
         public void FullMemoryReset()
         {
             LoadCoreGraph50FromJson();
@@ -74,12 +67,10 @@ namespace SocialCareerNetwork.Services
             CompletedRoadmapStepsCount = 0;
             ActiveTargetSpecialization = "Henüz Seçilmedi";
 
-            Requests.InitializeDefaultState();
+            // 250 kişilik havuzdan 7 derin kopya (Deep Copy) aday ile Modül 4'ü başlat
+            Requests.InitializeDefaultState(WideUsers250);
         }
 
-        /// <summary>
-        /// Modül 1: users_50.json dosyasını okuyarak 50 düğümlü yönsüz grafı inşa eder.
-        /// </summary>
         private void LoadCoreGraph50FromJson()
         {
             CoreGraph50.Clear();
@@ -111,21 +102,30 @@ namespace SocialCareerNetwork.Services
             }
         }
 
-        /// <summary>
-        /// Modül 2: users_250.json dosyasını okur (dosya yoksa 250 profillik veri setini JSON olarak üretip yazar)
-        /// ve Trie ağacını oluşturur. Başlangıçta dizi sırasızdır (IsWideArraySorted = false).
-        /// </summary>
         private void LoadWideUsers250FromJson()
         {
             WideTrie250.Clear();
 
-            if (!File.Exists(_users250Path))
+            bool needsRegeneration = !File.Exists(_users250Path);
+            List<UserNode>? users = null;
+
+            if (!needsRegeneration)
             {
-                GenerateAndWriteUsers250Json();
+                string json = File.ReadAllText(_users250Path, Encoding.UTF8);
+                users = JsonSerializer.Deserialize<List<UserNode>>(json, _jsonOptions);
+
+                if (users == null || users.Count != 250 || HasDuplicateNames(users))
+                {
+                    needsRegeneration = true;
+                }
             }
 
-            string json = File.ReadAllText(_users250Path, Encoding.UTF8);
-            List<UserNode>? users = JsonSerializer.Deserialize<List<UserNode>>(json, _jsonOptions);
+            if (needsRegeneration)
+            {
+                GenerateAndWriteUsers250Json();
+                string freshJson = File.ReadAllText(_users250Path, Encoding.UTF8);
+                users = JsonSerializer.Deserialize<List<UserNode>>(freshJson, _jsonOptions);
+            }
 
             if (users == null || users.Count == 0)
             {
@@ -144,9 +144,19 @@ namespace SocialCareerNetwork.Services
             IsWideArraySorted = false;
         }
 
-        /// <summary>
-        /// Modül 3: skills.json dosyasını okuyarak 10 uzmanlık alanlı dallanan DAG yapısını oluşturur.
-        /// </summary>
+        private bool HasDuplicateNames(List<UserNode> users)
+        {
+            HashSet<string> seenNames = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+            for (int i = 0; i < users.Count; i++)
+            {
+                if (!seenNames.Add(users[i].Name.Trim()))
+                {
+                    return true;
+                }
+            }
+            return false;
+        }
+
         private void LoadSkillsDagFromJson()
         {
             SkillHierarchy.Clear();
@@ -179,10 +189,6 @@ namespace SocialCareerNetwork.Services
             }
         }
 
-        /// <summary>
-        /// Modül 2: 250 kişilik diziyi MergeSort ile O(N log N) sürede sıralar, Binary Search kilidini açar
-        /// ve Top 10 Lider Tablosunu döndürür.
-        /// </summary>
         public UserNode[] SortWideUsersWithMergeSort()
         {
             WideUsers250 = MergeSorter.SortByFollowersAscending(WideUsers250);
@@ -190,26 +196,17 @@ namespace SocialCareerNetwork.Services
             return MergeSorter.GetTop10Leaderboard(WideUsers250);
         }
 
-        /// <summary>
-        /// Modül 2: 250 kişilik diziyi Fisher-Yates ile karıştırır ve Binary Search'ü yeniden kilitler (RE-DISABLE).
-        /// </summary>
         public void ShuffleAndResetWideUsers()
         {
             MergeSorter.ShuffleFisherYates(WideUsers250);
             IsWideArraySorted = false;
         }
 
-        /// <summary>
-        /// Modül 2: Yalnızca MergeSort çalıştırıldıktan sonra aktifleşen Binary Search aramasını yürütür.
-        /// </summary>
         public BinarySearchResult SearchWideUsersBinary(int targetFollowerCount)
         {
             return BinarySearcher.SearchByFollowerCount(WideUsers250, targetFollowerCount, IsWideArraySorted);
         }
 
-        /// <summary>
-        /// Modül 3: Hedef uzmanlık için Kahn algoritmasını çalıştırır ve dersleri FIFO Öğrenim Kuyruğuna Enqueue eder.
-        /// </summary>
         public KahnRoadmapResult BuildAndEnqueueRoadmap(string targetSpecialization)
         {
             KahnRoadmapResult result = SkillHierarchy.BuildRoadmapForSpecialization(targetSpecialization, out CustomQueue<SkillNode> queue);
@@ -220,9 +217,6 @@ namespace SocialCareerNetwork.Services
             return result;
         }
 
-        /// <summary>
-        /// Modül 3: Öğrenim kuyruğunun başındaki dersi FIFO kuralıyla Dequeue eder ve ilerlemeyi günceller.
-        /// </summary>
         public SkillNode? DequeueNextLearningStep()
         {
             if (ActiveLearningQueue.IsEmpty)
@@ -235,43 +229,46 @@ namespace SocialCareerNetwork.Services
             return completed;
         }
 
-        /// <summary>
-        /// Güncel graf ve geniş ağ verilerini JSON formatında diske yazar.
-        /// </summary>
-        public void SaveAllToJson()
+        public List<RequestCandidateCard> ShuffleModule4Candidates()
         {
-            List<UserNode> list50 = new List<UserNode>(CoreGraph50.UserCount);
-            foreach (UserNode u in CoreGraph50.Nodes.Values)
-            {
-                list50.Add(u);
-            }
-            File.WriteAllText(_users50Path, JsonSerializer.Serialize(list50, _jsonOptions), Encoding.UTF8);
-
-            List<UserNode> list250 = new List<UserNode>(WideUsers250.Length);
-            for (int i = 0; i < WideUsers250.Length; i++)
-            {
-                list250.Add(WideUsers250[i]);
-            }
-            File.WriteAllText(_users250Path, JsonSerializer.Serialize(list250, _jsonOptions), Encoding.UTF8);
+            return Requests.PickRandom7CandidatesDeepCopy(WideUsers250);
         }
 
         private void GenerateAndWriteUsers250Json()
         {
             string[] firstNames =
             {
-                "Ayşe", "Mehmet", "Zeynep", "Can", "Hande", "Ceren", "Defne", "Ezgi", "Aslı", "Büşra",
-                "Ahmet", "Emre", "Elif", "Burak", "Selin", "Caner", "Merve", "Kerem", "Deniz", "Ece",
-                "Kaan", "İrem", "Tolga", "Buse", "Onur", "Dilara", "Mert", "Oğuzhan", "Seda", "Hakan",
-                "Gamze", "Alperen", "Nisa", "Barış", "Sinan", "Furkan", "Gizem", "Yusuf", "Melis", "Taha",
-                "Aslıhan", "Batuhan", "Ebrar", "Serkan", "Arda", "Beyza", "Enes", "Sude", "İlayda", "Görkem"
+                "Ayşe", "Mehmet", "Zeynep", "Can", "Hande",
+                "Ceren", "Defne", "Ezgi", "Aslı", "Büşra",
+                "Ahmet", "Emre", "Elif", "Burak", "Selin",
+                "Caner", "Merve", "Kerem", "Deniz", "Ece",
+                "Kaan", "İrem", "Tolga", "Onur", "Dilara"
             };
 
             string[] lastNames =
             {
-                "Kurt", "Şimşek", "Şahin", "Güneş", "Doğan", "Kara", "Aksoy", "Yıldız", "Polat", "Aydın",
-                "Yılmaz", "Kaya", "Demir", "Çelik", "Arslan", "Özdemir", "Korkmaz", "Öztürk", "Erdoğan", "Koç",
-                "Yavuz", "Karaca", "Tekin", "Bulut", "Çetin", "Kaplan", "Özkan", "Keskin", "Taş", "Avcı"
+                "Kurt", "Şimşek", "Şahin", "Güneş", "Doğan",
+                "Kara", "Aksoy", "Yıldız", "Polat", "Aydın",
+                "Kaya", "Demir", "Çelik", "Arslan", "Özdemir"
             };
+
+            List<string> uniqueFullNames = new List<string>(firstNames.Length * lastNames.Length);
+            for (int f = 0; f < firstNames.Length; f++)
+            {
+                for (int l = 0; l < lastNames.Length; l++)
+                {
+                    uniqueFullNames.Add($"{firstNames[f]} {lastNames[l]}");
+                }
+            }
+
+            Random rng = new Random(2026);
+            for (int i = uniqueFullNames.Count - 1; i > 0; i--)
+            {
+                int swapIdx = rng.Next(0, i + 1);
+                string temp = uniqueFullNames[i];
+                uniqueFullNames[i] = uniqueFullNames[swapIdx];
+                uniqueFullNames[swapIdx] = temp;
+            }
 
             string[] sectors = { "Yapay Zeka", "Oyun", "Siber Güvenlik", "Backend", "Gömülü" };
             string[] titles =
@@ -280,28 +277,45 @@ namespace SocialCareerNetwork.Services
                 "ML Mühendisi", "Grafik Programcısı", "Sızma Testi Uzmanı", "Dağıtık Sistem Uzmanı", "IoT Geliştirici"
             };
 
+            string[][] sectorLangs =
+            {
+                new[] { "Python", "PyTorch", "SQL" },
+                new[] { "C++", "C#", "HLSL" },
+                new[] { "Python", "Bash", "C" },
+                new[] { "C#", "Go", "SQL" },
+                new[] { "C", "C++", "Rust" }
+            };
+
+            string[] clubs =
+            {
+                "İMÜ Yapay Zeka Kulübü", "İMÜ Oyun Geliştirme Topluluğu", "İMÜ Siber Güvenlik Kulübü",
+                "İMÜ Yazılım Mühendisliği Topluluğu", "İMÜ Robotik ve Otonom Sistemler"
+            };
+
             List<UserNode> generated = new List<UserNode>(250);
-            Random rng = new Random(2026); // Tekrarlanabilir deterministik dağılım
 
             for (int i = 0; i < 250; i++)
             {
-                string fName = firstNames[i % firstNames.Length];
-                string lName = lastNames[(i * 7 + i / 5) % lastNames.Length];
-                string sector = sectors[i % sectors.Length];
-                string title = titles[(i % 2 == 0) ? (i % 5) : (5 + (i % 5))];
+                int sectorIdx = i % sectors.Length;
+                string sector = sectors[sectorIdx];
+                string title = titles[(i % 2 == 0) ? sectorIdx : (5 + sectorIdx)];
+                int followers = (i == 37 || i == 142 || i == 211) ? 45 : rng.Next(4, 98);
 
-                // Bazı profillere özellikle 45 takipçi atayarak Binary Search testini garanti altına al
-                int followers = (i == 37 || i == 142 || i == 211) ? 45 : rng.Next(4, 96);
+                List<string> langs = new List<string>(sectorLangs[sectorIdx].Length);
+                for (int k = 0; k < sectorLangs[sectorIdx].Length; k++)
+                {
+                    langs.Add(sectorLangs[sectorIdx][k]);
+                }
 
                 generated.Add(new UserNode
                 {
                     Id = $"P-{i + 1:D3}",
-                    Name = $"{fName} {lName}",
+                    Name = uniqueFullNames[i],
                     Sector = sector,
                     Title = title,
                     FollowerCount = followers,
-                    ProgrammingLanguages = new List<string> { "C#", "Python" },
-                    Organizations = new List<string> { "İMÜ Bilgisayar Kulübü" }
+                    ProgrammingLanguages = langs,
+                    Organizations = new List<string> { clubs[sectorIdx] }
                 });
             }
 

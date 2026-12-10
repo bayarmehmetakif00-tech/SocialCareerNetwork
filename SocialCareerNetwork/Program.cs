@@ -20,7 +20,7 @@ app.UseDefaultFiles();
 app.UseStaticFiles();
 
 // =========================================================================
-// GENEL ÖZET METRİKLER (Üstteki 4 Özet Kartı İçin)
+// GENEL ÖZET METRİKLER
 // =========================================================================
 app.MapGet("/api/summary", (DataService ds) =>
 {
@@ -39,7 +39,7 @@ app.MapGet("/api/summary", (DataService ds) =>
 });
 
 // =========================================================================
-// MODÜL 1: 50 KİŞİLİK ÇEKİRDEK AĞ (YÖNSÜZ GRAF, BFS, 5-ADALI DFS, ÖNERİ)
+// MODÜL 1: 50 KİŞİLİK ÇEKİRDEK AĞ
 // =========================================================================
 app.MapGet("/api/module1/graph", (DataService ds) =>
 {
@@ -140,7 +140,7 @@ app.MapGet("/api/module1/recommendations/{userId}", (string userId, DataService 
 });
 
 // =========================================================================
-// MODÜL 2: 250 KİŞİLİK GENİŞ AĞ (MERGESORT, KİLİTLİ BINARY SEARCH, TRIE)
+// MODÜL 2: 250 KİŞİLİK BENZERSİZ GENİŞ AĞ
 // =========================================================================
 app.MapGet("/api/module2/users", (DataService ds) =>
 {
@@ -202,6 +202,7 @@ app.MapGet("/api/module2/binary-search", (int targetFollowers, DataService ds) =
         UserNode u = bsResult.MatchedUsers[i];
         matched.Add(new
         {
+            rank = i + 1,
             id = u.Id,
             name = u.Name,
             sector = u.Sector,
@@ -214,9 +215,9 @@ app.MapGet("/api/module2/binary-search", (int targetFollowers, DataService ds) =
     {
         isFound = bsResult.IsFound,
         isLocked = bsResult.IsLocked,
+        comparisonsCount = bsResult.ComparisonsCount,
         message = bsResult.Message,
-        matchedUsers = matched,
-        traceLogs = bsResult.TraceLogs
+        matchedUsers = matched
     });
 });
 
@@ -230,6 +231,7 @@ app.MapGet("/api/module2/trie", (string? prefix, DataService ds) =>
         UserNode u = matches[i];
         dto.Add(new
         {
+            rank = i + 1,
             id = u.Id,
             name = u.Name,
             sector = u.Sector,
@@ -247,7 +249,7 @@ app.MapPost("/api/module2/shuffle-reset", (DataService ds) =>
     return Results.Ok(new
     {
         isSorted = ds.IsWideArraySorted,
-        message = "250 kişilik dizi Fisher-Yates ile karıştırıldı ve Binary Search yeniden kilitlendi (Disabled)."
+        message = "250 kişilik dizi karıştırıldı ve Binary Search yeniden pasif hale getirildi."
     });
 });
 
@@ -323,12 +325,14 @@ app.MapPost("/api/module3/dequeue-step", (DataService ds) =>
 });
 
 // =========================================================================
-// MODÜL 4: İSTEK YÖNETİMİ PANELİ (STACK - LIFO) & FULL MEMORY RESET
+// MODÜL 4: İSTEK YÖNETİMİ PANELİ (7 DERİN KOPYA ADAY -> MEHMET YILMAZ)
 // =========================================================================
 app.MapGet("/api/module4/state", (DataService ds) =>
 {
     return Results.Ok(new
     {
+        targetUser = RequestService.FixedRecipientName,
+        targetTitle = RequestService.FixedRecipientTitle,
         candidates = ds.Requests.GetCandidateCards(),
         stackItems = ds.Requests.GetStackItemsTopToBottom(),
         historyItems = ds.Requests.GetDecisionHistory(),
@@ -337,12 +341,23 @@ app.MapGet("/api/module4/state", (DataService ds) =>
     });
 });
 
+app.MapPost("/api/module4/shuffle-candidates", (DataService ds) =>
+{
+    List<RequestCandidateCard> fresh7 = ds.ShuffleModule4Candidates();
+    return Results.Ok(new
+    {
+        targetUser = RequestService.FixedRecipientName,
+        targetTitle = RequestService.FixedRecipientTitle,
+        candidates = fresh7
+    });
+});
+
 app.MapPost("/api/module4/push", (string candidateId, DataService ds) =>
 {
-    ConnectionRequest? pushed = ds.Requests.PushFromCandidate(candidateId);
+    ConnectionRequest? pushed = ds.Requests.PushFromCandidate(candidateId, out string errorMsg);
     if (pushed == null)
     {
-        return Results.BadRequest(new { message = "Aday kullanıcı bulunamadı." });
+        return Results.BadRequest(new { message = errorMsg });
     }
     return Results.Ok(pushed);
 });
@@ -357,12 +372,21 @@ app.MapPost("/api/module4/pop", (bool accept, DataService ds) =>
     return Results.Ok(popped);
 });
 
+app.MapPost("/api/module4/reset", (DataService ds) =>
+{
+    ds.Requests.InitializeDefaultState(ds.WideUsers250);
+    return Results.Ok(new
+    {
+        message = "Bağlantı istekleri modülü başlangıç durumuna sıfırlandı."
+    });
+});
+
 app.MapPost("/api/system/full-memory-reset", (DataService ds) =>
 {
     ds.FullMemoryReset();
     return Results.Ok(new
     {
-        message = "Tam Hafıza Sıfırlama (Full Memory Reset) tamamlandı. Stack, geçmiş ve tüm JSON veri setleri başlangıç durumuna döndürüldü."
+        message = "Tam Hafıza Sıfırlama tamamlandı. Tüm modüller başlangıç durumuna döndürüldü."
     });
 });
 
