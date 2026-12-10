@@ -1,0 +1,456 @@
+﻿[
+  {
+    "Id": "U1",
+    "Name": "Kerem Aydın",
+    "Sector": "Yapay Zeka",
+    "Title": "AI Takım Lideri",
+    "ProgrammingLanguages": [ "Python", "C++" ],
+    "Organizations": [ "İMÜ AI", "IEEE" ],
+    "NeighborIds": [ "U2", "U3", "U4", "U5", "U11", "U31" ]
+  },
+  {
+    "Id": "U2",
+    "Name": "Zeynep Kaya",
+    "Sector": "Yapay Zeka",
+    "Title": "Veri Bilimci",
+    "ProgrammingLanguages": [ "Python", "R" ],
+    "Organizations": [ "İMÜ AI", "GDG" ],
+    "NeighborIds": [ "U1", "U3", "U6", "U7" ]
+  },
+  {
+    "Id": "U3",
+    "Name": "Emre Demir",
+    "Sector": "Yapay Zeka",
+    "Title": "NLP Mühendisi",
+    "ProgrammingLanguages": [ "Python", "PyTorch" ],
+    "Organizations": [ "İMÜ AI" ],
+    "NeighborIds": [ "U1", "U2", "U4", "U8" ]
+  },
+  {
+    "Id": "U4",
+    "Name": "Elif Şahin",
+    "Sector": "Yapay Zeka",
+    "Title": "Bilgisayarlı Görü Uzmanı",
+    "ProgrammingLanguages": [ "Python", "C++" ],
+    "Organizations": [ "IEEE" ],
+    "NeighborIds": [ "U1", "U3", "U5", "U9" ]
+  },
+  {
+    "Id": "U5",
+    "Name": "Burak Çelik",
+    "Sector": "Yapay Zeka",
+    "Title": "MLOps Mühendisi",
+    "ProgrammingLanguages": [ "Python", "Docker" ],
+    "Organizations": [ "İMÜ AI", "GDG" ],
+    "NeighborIds": [ "U1", "U4", "U10" ]
+  },
+  {
+    "Id": "U6",
+    "Name": "Ahmet Yılmaz",
+    "Sector": "Yapay Zeka",
+    "Title": "Derin Öğrenme Araştırmacısı",
+    "ProgrammingLanguages": [ "Python", "PyTorch" ],
+    "Organizations": [ "İMÜ AI" ],
+    "NeighborIds": [ "U2", "U7", "U8" ]
+  },
+  {
+    "Id": "U7",
+    "Name": "Selin Arslan",
+    "Sector": "Yapay Zeka",
+    "Title": "Veri Analisti",
+    "ProgrammingLanguages": [ "Python", "SQL" ],
+    "Organizations": [ "GDG" ],
+    "NeighborIds": [ "U2", "U6", "U9" ]
+  },
+  {
+    "Id": "U8",
+    "Name": "Caner Öztürk",
+    "Sector": "Yapay Zeka",
+    "Title": "LLM Geliştirici",
+    "ProgrammingLanguages": [ "Python", "C++" ],
+    "Organizations": [ "İMÜ AI" ],
+    "NeighborIds": [ "U3", "U6", "U10" ]
+  },
+  {
+    "Id": "U9",
+    "Name": "Merve Özdemir",
+    "Sector": "Yapay Zeka",
+    "Title": "Yapay Zeka Etiği Uzmanı",
+    "ProgrammingLanguages": [ "Python" ],
+    "Organizations": [ "IEEE" ],
+    "NeighborIds": [ "U4", "U7", "U10" ]
+  },
+  {
+    "Id": "U10",
+    "Name": "Kaan Yıldız",
+    "Sector": "Yapay Zeka",
+    "Title": "Pekiştirmeli Öğrenme Uzmanı",
+    "ProgrammingLanguages": [ "Python", "Julia" ],
+    "Organizations": [ "İMÜ AI", "IEEE" ],
+    "NeighborIds": [ "U5", "U8", "U9", "U21" ]
+  },
+
+  {
+    "Id": "U11",
+    "Name": "Deniz Aksoy",
+    "Sector": "Oyun",
+    "Title": "Oyun Motoru Lideri",
+    "ProgrammingLanguages": [ "C++", "C#" ],
+    "Organizations": [ "İMÜ GameDev", "GGJ" ],
+    "NeighborIds": [ "U1", "U12", "U13", "U14", "U15", "U41" ]
+  },
+  {
+    "Id": "U12",
+    "Name": "Ece Korkmaz",
+    "Sector": "Oyun",
+    "Title": "3D Grafik Programcısı",
+    "ProgrammingLanguages": [ "C++", "HLSL" ],
+    "Organizations": [ "İMÜ GameDev" ],
+    "NeighborIds": [ "U11", "U13", "U16", "U17" ]
+  },
+  {
+    "Id": "U13",
+    "Name": "Tolga Erdoğan",
+    "Sector": "Oyun",
+    "Title": "Fizik Motoru Geliştirici",
+    "ProgrammingLanguages": [ "C++", "C#" ],
+    "Organizations": [ "GGJ", "IEEE" ],
+    "NeighborIds": [ "U11", "U12", "U14", "U18" ]
+  },
+  {
+    "Id": "U14",
+    "Name": "İrem Polat",
+    "Sector": "Oyun",
+    "Title": "Unity & XR Geliştirici",
+    "ProgrammingLanguages": [ "C#", "ShaderLab" ],
+    "Organizations": [ "İMÜ GameDev" ],
+    "NeighborIds": [ "U11", "U13", "U15", "U19" ]
+  },
+  {
+    "Id": "U15",
+    "Name": "Onur Kurt",
+    "Sector": "Oyun",
+    "Title": "Unreal Engine Uzmanı",
+    "ProgrammingLanguages": [ "C++", "Lua" ],
+    "Organizations": [ "İMÜ GameDev", "GGJ" ],
+    "NeighborIds": [ "U11", "U14", "U20" ]
+  },
+  {
+    "Id": "U16",
+    "Name": "Buse Koç",
+    "Sector": "Oyun",
+    "Title": "Teknik Sanatçı (Tech Art)",
+    "ProgrammingLanguages": [ "Python", "HLSL" ],
+    "Organizations": [ "İMÜ GameDev" ],
+    "NeighborIds": [ "U12", "U17", "U18" ]
+  },
+  {
+    "Id": "U17",
+    "Name": "Tuna Kara",
+    "Sector": "Siber Güvenlik",
+    "Title": "SOC Takım Lideri",
+    "ProgrammingLanguages": [ "Python", "Bash", "C" ],
+    "Organizations": [ "İMÜ Siber", "OWASP" ],
+    "NeighborIds": [ "U12", "U21", "U22", "U23", "U24" ]
+  },
+  {
+    "Id": "U18",
+    "Name": "Dilara Güneş",
+    "Sector": "Oyun",
+    "Title": "Oyun Yapay Zekası Uzmanı",
+    "ProgrammingLanguages": [ "C#", "C++" ],
+    "Organizations": [ "GGJ" ],
+    "NeighborIds": [ "U13", "U16", "U19" ]
+  },
+  {
+    "Id": "U19",
+    "Name": "Mert Acar",
+    "Sector": "Oyun",
+    "Title": "Multiplayer Ağ Programcısı",
+    "ProgrammingLanguages": [ "C#", "Go" ],
+    "Organizations": [ "İMÜ GameDev", "IEEE" ],
+    "NeighborIds": [ "U14", "U18", "U20" ]
+  },
+  {
+    "Id": "U20",
+    "Name": "Arda Polat",
+    "Sector": "Oyun",
+    "Title": "Level & Sistem Tasarımcısı",
+    "ProgrammingLanguages": [ "C#", "Lua" ],
+    "Organizations": [ "GGJ" ],
+    "NeighborIds": [ "U15", "U19" ]
+  },
+
+  {
+    "Id": "U21",
+    "Name": "Oğuzhan Yavuz",
+    "Sector": "Siber Güvenlik",
+    "Title": "Sızma Testi Uzmanı",
+    "ProgrammingLanguages": [ "Python", "Bash" ],
+    "Organizations": [ "İMÜ Siber", "OWASP" ],
+    "NeighborIds": [ "U10", "U17", "U22", "U25", "U26" ]
+  },
+  {
+    "Id": "U22",
+    "Name": "Seda Karaca",
+    "Sector": "Siber Güvenlik",
+    "Title": "Kriptoloji Araştırmacısı",
+    "ProgrammingLanguages": [ "C", "Rust", "Python" ],
+    "Organizations": [ "İMÜ Siber", "IEEE" ],
+    "NeighborIds": [ "U17", "U21", "U23", "U27" ]
+  },
+  {
+    "Id": "U23",
+    "Name": "Hakan Tekin",
+    "Sector": "Siber Güvenlik",
+    "Title": "Tersine Mühendislik Uzmanı",
+    "ProgrammingLanguages": [ "C", "Assembly" ],
+    "Organizations": [ "İMÜ Siber" ],
+    "NeighborIds": [ "U17", "U22", "U24", "U28" ]
+  },
+  {
+    "Id": "U24",
+    "Name": "Defne Polat",
+    "Sector": "Siber Güvenlik",
+    "Title": "Ağ Güvenliği Mimarı",
+    "ProgrammingLanguages": [ "Python", "Go" ],
+    "Organizations": [ "OWASP", "IEEE" ],
+    "NeighborIds": [ "U17", "U23", "U25", "U29" ]
+  },
+  {
+    "Id": "U25",
+    "Name": "Alperen Doğan",
+    "Sector": "Siber Güvenlik",
+    "Title": "Bulut Güvenliği Uzmanı",
+    "ProgrammingLanguages": [ "Python", "Bash" ],
+    "Organizations": [ "İMÜ Siber" ],
+    "NeighborIds": [ "U21", "U24", "U30" ]
+  },
+  {
+    "Id": "U26",
+    "Name": "Nisa Çetin",
+    "Sector": "Siber Güvenlik",
+    "Title": "Zararlı Yazılım Analisti",
+    "ProgrammingLanguages": [ "C", "Python" ],
+    "Organizations": [ "İMÜ Siber", "OWASP" ],
+    "NeighborIds": [ "U21", "U27", "U28" ]
+  },
+  {
+    "Id": "U27",
+    "Name": "Barış Kaplan",
+    "Sector": "Siber Güvenlik",
+    "Title": "Adli Bilişim Uzmanı",
+    "ProgrammingLanguages": [ "Python", "Bash" ],
+    "Organizations": [ "IEEE" ],
+    "NeighborIds": [ "U22", "U26", "U29" ]
+  },
+  {
+    "Id": "U28",
+    "Name": "Ceren Özkan",
+    "Sector": "Siber Güvenlik",
+    "Title": "Web Uygulama Güvenliği",
+    "ProgrammingLanguages": [ "JavaScript", "Python" ],
+    "Organizations": [ "OWASP" ],
+    "NeighborIds": [ "U23", "U26", "U30" ]
+  },
+  {
+    "Id": "U29",
+    "Name": "Sinan Keskin",
+    "Sector": "Siber Güvenlik",
+    "Title": "Zero-Trust Mimarı",
+    "ProgrammingLanguages": [ "Go", "C" ],
+    "Organizations": [ "İMÜ Siber" ],
+    "NeighborIds": [ "U24", "U27", "U30", "U31" ]
+  },
+  {
+    "Id": "U30",
+    "Name": "Başak Demir",
+    "Sector": "Siber Güvenlik",
+    "Title": "Tehdit İstihbaratı Uzmanı",
+    "ProgrammingLanguages": [ "Python", "SQL" ],
+    "Organizations": [ "OWASP", "IEEE" ],
+    "NeighborIds": [ "U25", "U28", "U29" ]
+  },
+
+  {
+    "Id": "U31",
+    "Name": "Furkan Taş",
+    "Sector": "Backend",
+    "Title": "Backend Sistem Lideri",
+    "ProgrammingLanguages": [ "C#", "Go", "SQL" ],
+    "Organizations": [ "İMÜ Yazılım", "GDG" ],
+    "NeighborIds": [ "U1", "U29", "U32", "U33", "U34", "U35" ]
+  },
+  {
+    "Id": "U32",
+    "Name": "Gizem Avcı",
+    "Sector": "Backend",
+    "Title": "Mikroservis Mimarı",
+    "ProgrammingLanguages": [ "C#", "Docker", "SQL" ],
+    "Organizations": [ "İMÜ Yazılım", "IEEE" ],
+    "NeighborIds": [ "U31", "U33", "U36", "U37" ]
+  },
+  {
+    "Id": "U33",
+    "Name": "Yusuf Şimşek",
+    "Sector": "Backend",
+    "Title": "Veritabanı Mühendisi",
+    "ProgrammingLanguages": [ "SQL", "C#", "Python" ],
+    "Organizations": [ "İMÜ Yazılım" ],
+    "NeighborIds": [ "U31", "U32", "U34", "U38" ]
+  },
+  {
+    "Id": "U34",
+    "Name": "Melis Uçar",
+    "Sector": "Backend",
+    "Title": "API & Event-Driven Uzmanı",
+    "ProgrammingLanguages": [ "Go", "C#" ],
+    "Organizations": [ "GDG", "IEEE" ],
+    "NeighborIds": [ "U31", "U33", "U35", "U39" ]
+  },
+  {
+    "Id": "U35",
+    "Name": "Taha Bulut",
+    "Sector": "Backend",
+    "Title": "Yüksek Erişilebilirlik Uzmanı",
+    "ProgrammingLanguages": [ "Rust", "Go", "SQL" ],
+    "Organizations": [ "İMÜ Yazılım" ],
+    "NeighborIds": [ "U31", "U34", "U40", "U41" ]
+  },
+  {
+    "Id": "U36",
+    "Name": "Aslıhan Yüksel",
+    "Sector": "Backend",
+    "Title": "Bulut & Kubernetes Uzmanı",
+    "ProgrammingLanguages": [ "Go", "Python" ],
+    "Organizations": [ "GDG" ],
+    "NeighborIds": [ "U32", "U37", "U38" ]
+  },
+  {
+    "Id": "U37",
+    "Name": "Batuhan Er",
+    "Sector": "Backend",
+    "Title": "Dağıtık Önbellek Uzmanı",
+    "ProgrammingLanguages": [ "Java", "C#" ],
+    "Organizations": [ "IEEE" ],
+    "NeighborIds": [ "U32", "U36", "U39" ]
+  },
+  {
+    "Id": "U38",
+    "Name": "Ebrar Sönmez",
+    "Sector": "Backend",
+    "Title": ".NET Core Geliştirici",
+    "ProgrammingLanguages": [ "C#", "SQL" ],
+    "Organizations": [ "İMÜ Yazılım" ],
+    "NeighborIds": [ "U33", "U36", "U40" ]
+  },
+  {
+    "Id": "U39",
+    "Name": "Serkan Yalçın",
+    "Sector": "Backend",
+    "Title": "Mesaj Kuyruğu & Kafka Uzmanı",
+    "ProgrammingLanguages": [ "Java", "Go" ],
+    "Organizations": [ "GDG" ],
+    "NeighborIds": [ "U34", "U37", "U40" ]
+  },
+  {
+    "Id": "U40",
+    "Name": "Dilara Aslan",
+    "Sector": "Backend",
+    "Title": "API Güvenliği & GraphQL",
+    "ProgrammingLanguages": [ "C#", "TypeScript" ],
+    "Organizations": [ "İMÜ Yazılım", "IEEE" ],
+    "NeighborIds": [ "U35", "U38", "U39" ]
+  },
+
+  {
+    "Id": "U41",
+    "Name": "Koray Çetin",
+    "Sector": "Gömülü",
+    "Title": "Gömülü Sistemler Lideri",
+    "ProgrammingLanguages": [ "C", "C++", "Rust" ],
+    "Organizations": [ "İMÜ Robotik", "Teknofest" ],
+    "NeighborIds": [ "U11", "U35", "U42", "U43", "U44", "U45" ]
+  },
+  {
+    "Id": "U42",
+    "Name": "Beyza Tunç",
+    "Sector": "Gömülü",
+    "Title": "RTOS Çekirdek Geliştirici",
+    "ProgrammingLanguages": [ "C", "Rust" ],
+    "Organizations": [ "İMÜ Robotik", "IEEE" ],
+    "NeighborIds": [ "U41", "U43", "U46", "U47" ]
+  },
+  {
+    "Id": "U43",
+    "Name": "Enes Karahan",
+    "Sector": "Gömülü",
+    "Title": "FPGA & Verilog Mühendisi",
+    "ProgrammingLanguages": [ "C", "Verilog" ],
+    "Organizations": [ "Teknofest", "IEEE" ],
+    "NeighborIds": [ "U41", "U42", "U44", "U48" ]
+  },
+  {
+    "Id": "U44",
+    "Name": "Sude Başar",
+    "Sector": "Gömülü",
+    "Title": "Otonom Araç Kontrol Uzmanı",
+    "ProgrammingLanguages": [ "C++", "Python" ],
+    "Organizations": [ "İMÜ Robotik" ],
+    "NeighborIds": [ "U41", "U43", "U45", "U49" ]
+  },
+  {
+    "Id": "U45",
+    "Name": "Umut Can",
+    "Sector": "Gömülü",
+    "Title": "IoT Haberleşme Mühendisi",
+    "ProgrammingLanguages": [ "C", "C++" ],
+    "Organizations": [ "Teknofest" ],
+    "NeighborIds": [ "U41", "U44", "U50" ]
+  },
+  {
+    "Id": "U46",
+    "Name": "İlayda Kılıç",
+    "Sector": "Gömülü",
+    "Title": "Sensör Füzyonu Uzmanı",
+    "ProgrammingLanguages": [ "C++", "C" ],
+    "Organizations": [ "İMÜ Robotik", "Teknofest" ],
+    "NeighborIds": [ "U42", "U47", "U48" ]
+  },
+  {
+    "Id": "U47",
+    "Name": "Görkem Akın",
+    "Sector": "Gömülü",
+    "Title": "Düşük Güçlü MCU Tasarımcısı",
+    "ProgrammingLanguages": [ "C", "Assembly" ],
+    "Organizations": [ "IEEE" ],
+    "NeighborIds": [ "U42", "U46", "U49" ]
+  },
+  {
+    "Id": "U48",
+    "Name": "Damla Sezer",
+    "Sector": "Gömülü",
+    "Title": "Endüstriyel Robotik Uzmanı",
+    "ProgrammingLanguages": [ "C++", "Python" ],
+    "Organizations": [ "İMÜ Robotik" ],
+    "NeighborIds": [ "U43", "U46", "U50" ]
+  },
+  {
+    "Id": "U49",
+    "Name": "Berkay Turan",
+    "Sector": "Gömülü",
+    "Title": "Gömülü Linux Geliştirici",
+    "ProgrammingLanguages": [ "C", "Bash" ],
+    "Organizations": [ "Teknofest" ],
+    "NeighborIds": [ "U44", "U47", "U50" ]
+  },
+  {
+    "Id": "U50",
+    "Name": "Arda Güler",
+    "Sector": "Gömülü",
+    "Title": "Aviyonik Sistem Mühendisi",
+    "ProgrammingLanguages": [ "C", "C++", "Rust" ],
+    "Organizations": [ "İMÜ Robotik", "Teknofest" ],
+    "NeighborIds": [ "U45", "U48", "U49" ]
+  }
+]

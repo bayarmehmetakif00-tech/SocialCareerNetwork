@@ -1,0 +1,197 @@
+﻿[
+  {
+    "SkillId": "CS101",
+    "SkillName": "Veri Yapıları & Algoritmalar",
+    "Sector": "Temel Çekirdek",
+    "Tier": 0,
+    "IsSpecialization": false,
+    "PrerequisiteIds": []
+  },
+  {
+    "SkillId": "CS102",
+    "SkillName": "Python & İstatistik",
+    "Sector": "Temel Çekirdek",
+    "Tier": 0,
+    "IsSpecialization": false,
+    "PrerequisiteIds": []
+  },
+  {
+    "SkillId": "CS103",
+    "SkillName": "Linux, Ağ & Git Temelleri",
+    "Sector": "Temel Çekirdek",
+    "Tier": 0,
+    "IsSpecialization": false,
+    "PrerequisiteIds": []
+  },
+  {
+    "SkillId": "CS104",
+    "SkillName": "Nesne Yönelimli Programlama (OOP)",
+    "Sector": "Temel Çekirdek",
+    "Tier": 0,
+    "IsSpecialization": false,
+    "PrerequisiteIds": []
+  },
+
+  {
+    "SkillId": "INT201",
+    "SkillName": "Makine Öğrenmesi Temelleri",
+    "Sector": "Ara Yetkinlik",
+    "Tier": 1,
+    "IsSpecialization": false,
+    "PrerequisiteIds": [ "CS101", "CS102" ]
+  },
+  {
+    "SkillId": "INT202",
+    "SkillName": "Lineer Cebir & 3D Matematik",
+    "Sector": "Ara Yetkinlik",
+    "Tier": 1,
+    "IsSpecialization": false,
+    "PrerequisiteIds": [ "CS101", "CS104" ]
+  },
+  {
+    "SkillId": "INT203",
+    "SkillName": "Ağ Protokolleri & Kriptografi",
+    "Sector": "Ara Yetkinlik",
+    "Tier": 1,
+    "IsSpecialization": false,
+    "PrerequisiteIds": [ "CS101", "CS103" ]
+  },
+  {
+    "SkillId": "INT204",
+    "SkillName": "İlişkisel Veritabanları & SQL",
+    "Sector": "Ara Yetkinlik",
+    "Tier": 1,
+    "IsSpecialization": false,
+    "PrerequisiteIds": [ "CS101", "CS104" ]
+  },
+  {
+    "SkillId": "INT205",
+    "SkillName": "Modern Web & UI Temelleri",
+    "Sector": "Ara Yetkinlik",
+    "Tier": 1,
+    "IsSpecialization": false,
+    "PrerequisiteIds": [ "CS104" ]
+  },
+  {
+    "SkillId": "INT206",
+    "SkillName": "C Programlama & Mikrodenetleyiciler",
+    "Sector": "Ara Yetkinlik",
+    "Tier": 1,
+    "IsSpecialization": false,
+    "PrerequisiteIds": [ "CS101", "CS103" ]
+  },
+
+  {
+    "SkillId": "ADV301",
+    "SkillName": "Derin Öğrenme & Sinir Ağları",
+    "Sector": "İleri Modül",
+    "Tier": 2,
+    "IsSpecialization": false,
+    "PrerequisiteIds": [ "INT201" ]
+  },
+  {
+    "SkillId": "ADV302",
+    "SkillName": "Docker, CI/CD & Konteynerler",
+    "Sector": "İleri Modül",
+    "Tier": 2,
+    "IsSpecialization": false,
+    "PrerequisiteIds": [ "CS103", "INT204" ]
+  },
+  {
+    "SkillId": "ADV303",
+    "SkillName": "Dağıtık Sistemler & Mikroservis",
+    "Sector": "İleri Modül",
+    "Tier": 2,
+    "IsSpecialization": false,
+    "PrerequisiteIds": [ "INT203", "INT204" ]
+  },
+  {
+    "SkillId": "ADV304",
+    "SkillName": "Mobil Arayüz & Yerel Depolama",
+    "Sector": "İleri Modül",
+    "Tier": 2,
+    "IsSpecialization": false,
+    "PrerequisiteIds": [ "INT204", "INT205" ]
+  },
+
+  {
+    "SkillId": "SPEC_AI",
+    "SkillName": "LLM & Doğal Dil İşleme Uzmanı",
+    "Sector": "Yapay Zeka",
+    "Tier": 3,
+    "IsSpecialization": true,
+    "PrerequisiteIds": [ "ADV301" ]
+  },
+  {
+    "SkillId": "SPEC_GAME",
+    "SkillName": "3D Oyun Motoru & Shader Uzmanı",
+    "Sector": "Oyun Dev",
+    "Tier": 3,
+    "IsSpecialization": true,
+    "PrerequisiteIds": [ "INT202" ]
+  },
+  {
+    "SkillId": "SPEC_SEC",
+    "SkillName": "Sızma Testi & SOC Güvenlik Uzmanı",
+    "Sector": "Siber Güvenlik",
+    "Tier": 3,
+    "IsSpecialization": true,
+    "PrerequisiteIds": [ "INT203" ]
+  },
+  {
+    "SkillId": "SPEC_BACK",
+    "SkillName": "Yüksek Ölçekli Backend Mimarı",
+    "Sector": "Backend",
+    "Tier": 3,
+    "IsSpecialization": true,
+    "PrerequisiteIds": [ "ADV303" ]
+  },
+  {
+    "SkillId": "SPEC_EMB",
+    "SkillName": "RTOS & Gömülü Sistem Uzmanı",
+    "Sector": "Gömülü",
+    "Tier": 3,
+    "IsSpecialization": true,
+    "PrerequisiteIds": [ "INT206" ]
+  },
+  {
+    "SkillId": "SPEC_MOB",
+    "SkillName": "Cross-Platform Mobil Geliştirici",
+    "Sector": "Mobil Dev",
+    "Tier": 3,
+    "IsSpecialization": true,
+    "PrerequisiteIds": [ "ADV304" ]
+  },
+  {
+    "SkillId": "SPEC_DEVOPS",
+    "SkillName": "Kubernetes & Cloud DevOps Lideri",
+    "Sector": "DevOps",
+    "Tier": 3,
+    "IsSpecialization": true,
+    "PrerequisiteIds": [ "ADV302" ]
+  },
+  {
+    "SkillId": "SPEC_FRONT",
+    "SkillName": "Modern Frontend & Performans Uzmanı",
+    "Sector": "Frontend",
+    "Tier": 3,
+    "IsSpecialization": true,
+    "PrerequisiteIds": [ "INT205" ]
+  },
+  {
+    "SkillId": "SPEC_DBA",
+    "SkillName": "Kurumsal Veritabanı Yöneticisi (DBA)",
+    "Sector": "DBA",
+    "Tier": 3,
+    "IsSpecialization": true,
+    "PrerequisiteIds": [ "INT204", "ADV302" ]
+  },
+  {
+    "SkillId": "SPEC_CHAIN",
+    "SkillName": "Akıllı Kontrat & Blokzincir Uzmanı",
+    "Sector": "Blokzincir",
+    "Tier": 3,
+    "IsSpecialization": true,
+    "PrerequisiteIds": [ "INT203", "ADV303" ]
+  }
+]

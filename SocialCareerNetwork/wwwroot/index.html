@@ -1,0 +1,1500 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>5 Sektörlü Sosyal Ağ ve Kariyer Analiz Sistemi</title>
+    <style>
+        :root {
+            --bg-body: #090d16;
+            --bg-card: #111827;
+            --bg-sub: #0b1120;
+            --border: #1f2937;
+            --border-light: #374151;
+            --text-main: #f3f4f6;
+            --text-muted: #9ca3af;
+            --blue: #38bdf8;
+            --emerald: #10b981;
+            --amber: #f59e0b;
+            --red: #ef4444;
+            --purple: #a855f7;
+            --pink: #ec4899;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Inter, system-ui, -apple-system, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            padding: 20px 28px 48px 28px;
+            line-height: 1.45;
+        }
+
+        .container {
+            max-width: 1380px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        /* Üst Başlık ve Hızlı Navigasyon */
+        .hero-header {
+            background: linear-gradient(135deg, #0f172a 0%, #111827 100%);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 20px 24px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .hero-tag {
+            font-size: 0.72rem;
+            letter-spacing: 1.2px;
+            text-transform: uppercase;
+            color: var(--blue);
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        .hero-header h1 {
+            font-size: 1.45rem;
+            font-weight: 700;
+            color: #ffffff;
+        }
+
+        .hero-header p {
+            font-size: 0.84rem;
+            color: var(--text-muted);
+            margin-top: 4px;
+        }
+
+        .nav-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 12px;
+        }
+
+        .nav-pill {
+            background: var(--bg-sub);
+            border: 1px solid var(--border-light);
+            color: var(--text-muted);
+            padding: 5px 12px;
+            border-radius: 6px;
+            font-size: 0.76rem;
+            text-decoration: none;
+            transition: 0.15s;
+        }
+
+            .nav-pill:hover {
+                border-color: var(--blue);
+                color: #fff;
+            }
+
+        /* Üst 4 Metrik Kartı */
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 14px;
+        }
+
+        @media (max-width: 1024px) {
+            .metrics-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .metric-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 14px 18px;
+        }
+
+        .metric-title {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            color: var(--text-muted);
+        }
+
+        .metric-value {
+            font-size: 1.35rem;
+            font-weight: 700;
+            margin: 4px 0;
+            color: #fff;
+        }
+
+        .metric-sub {
+            font-size: 0.74rem;
+            color: var(--blue);
+        }
+
+        /* 4 Dikey Modül Blokları */
+        .module-block {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 20px 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .module-header {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 12px;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 12px;
+        }
+
+        .module-kicker {
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.9px;
+            margin-bottom: 3px;
+        }
+
+        .module-header h2 {
+            font-size: 1.15rem;
+            font-weight: 700;
+        }
+
+        .module-header p {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            margin-top: 2px;
+        }
+
+        .badge-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .status-badge {
+            background: var(--bg-sub);
+            border: 1px solid var(--border-light);
+            padding: 5px 10px;
+            border-radius: 6px;
+            font-size: 0.75rem;
+            color: var(--text-muted);
+        }
+
+        /* Kontroller & Butonlar */
+        .controls-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            align-items: center;
+        }
+
+        select, input[type="text"], input[type="number"] {
+            background: var(--bg-sub);
+            border: 1px solid var(--border-light);
+            color: var(--text-main);
+            padding: 8px 12px;
+            border-radius: 7px;
+            font-size: 0.82rem;
+            outline: none;
+        }
+
+            select:focus, input:focus {
+                border-color: var(--blue);
+            }
+
+        button {
+            cursor: pointer;
+            border: none;
+            border-radius: 7px;
+            padding: 8px 14px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            transition: all 0.15s ease;
+        }
+
+            button:disabled {
+                opacity: 0.38;
+                cursor: not-allowed;
+            }
+
+        .btn-blue {
+            background: var(--blue);
+            color: #090d16;
+        }
+
+            .btn-blue:hover:not(:disabled) {
+                background: #7dd3fc;
+            }
+
+        .btn-emerald {
+            background: var(--emerald);
+            color: #090d16;
+        }
+
+            .btn-emerald:hover:not(:disabled) {
+                background: #34d399;
+            }
+
+        .btn-amber {
+            background: var(--amber);
+            color: #090d16;
+        }
+
+            .btn-amber:hover:not(:disabled) {
+                background: #fbbf24;
+            }
+
+        .btn-red {
+            background: var(--red);
+            color: #ffffff;
+        }
+
+            .btn-red:hover:not(:disabled) {
+                background: #f87171;
+            }
+
+        .btn-ghost {
+            background: #1f2937;
+            color: var(--text-main);
+            border: 1px solid var(--border-light);
+        }
+
+            .btn-ghost:hover:not(:disabled) {
+                background: #374151;
+            }
+
+        /* Alt Grid Düzenleri */
+        .mod1-grid {
+            display: grid;
+            grid-template-columns: 1.45fr 1fr;
+            gap: 16px;
+        }
+
+        .mod2-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 16px;
+        }
+
+        .mod3-grid {
+            display: grid;
+            grid-template-columns: 1.45fr 1fr;
+            gap: 16px;
+        }
+
+        .mod4-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.25fr;
+            gap: 16px;
+        }
+
+        @media (max-width: 1100px) {
+            .mod1-grid, .mod2-grid, .mod3-grid, .mod4-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .sub-panel {
+            background: var(--bg-sub);
+            border: 1px solid var(--border);
+            border-radius: 9px;
+            padding: 12px 14px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .sub-title {
+            font-size: 0.74rem;
+            text-transform: uppercase;
+            letter-spacing: 0.7px;
+            color: var(--text-muted);
+            font-weight: 700;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        canvas {
+            width: 100%;
+            display: block;
+            border-radius: 6px;
+            background: #060a12;
+        }
+
+        .legend-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            font-size: 0.75rem;
+            color: var(--text-muted);
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            display: inline-block;
+        }
+
+        .console-box {
+            background: #04070d;
+            border: 1px solid #1e293b;
+            border-radius: 7px;
+            padding: 10px 12px;
+            font-family: Consolas, 'Courier New', monospace;
+            font-size: 0.76rem;
+            color: #34d399;
+            max-height: 175px;
+            overflow-y: auto;
+            white-space: pre-wrap;
+        }
+
+        .scroll-area {
+            max-height: 290px;
+            overflow-y: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.79rem;
+        }
+
+        th, td {
+            padding: 8px 10px;
+            text-align: left;
+            border-bottom: 1px solid #1f2937;
+        }
+
+        th {
+            color: var(--text-muted);
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            background: #090e1a;
+            position: sticky;
+            top: 0;
+        }
+
+        .pill {
+            display: inline-block;
+            padding: 2px 8px;
+            border-radius: 999px;
+            font-size: 0.7rem;
+            font-weight: 600;
+            background: #1f2937;
+            color: #e5e7eb;
+        }
+
+        /* Modül 3 İlerleme Çubuğu */
+        .progress-track {
+            width: 100%;
+            height: 10px;
+            background: #1f2937;
+            border-radius: 999px;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            width: 0%;
+            background: linear-gradient(90deg, var(--blue), var(--emerald));
+            transition: width 0.25s ease;
+        }
+
+        .queue-item {
+            background: #111827;
+            border: 1px solid #1f2937;
+            border-left: 4px solid var(--amber);
+            padding: 8px 10px;
+            border-radius: 6px;
+            margin-bottom: 6px;
+            font-size: 0.79rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+            .queue-item.head {
+                border-left-color: var(--emerald);
+                background: rgba(16, 185, 129, 0.1);
+            }
+
+        /* Modül 4 Kartlar ve Stack */
+        .candidate-card {
+            background: #111827;
+            border: 1px solid #1f2937;
+            border-radius: 8px;
+            padding: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .stack-card {
+            background: #111827;
+            border: 1px solid #1f2937;
+            border-radius: 7px;
+            padding: 9px 12px;
+            margin-bottom: 7px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.8rem;
+        }
+
+            .stack-card.top {
+                border-color: var(--amber);
+                background: rgba(245, 158, 11, 0.12);
+            }
+
+        .rec-row {
+            background: #111827;
+            border: 1px solid #1f2937;
+            border-radius: 6px;
+            padding: 7px 10px;
+            margin-bottom: 6px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.78rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- ÜST BAŞLIK -->
+        <div class="hero-header">
+            <div>
+                <div class="hero-tag">VERİ YAPILARI VE ALGORİTMALAR • C# 12 & .NET 8 SİSTEM PROTOTİPİ</div>
+                <h1>5 Sektörlü Sosyal Ağ ve Kariyer Analiz Sistemi</h1>
+                <p>Yönsüz Graf Analitiği (BFS / Dominant Sektör DFS), 250 Kişilik Benchmark (MergeSort, Kilitli Binary Search, Trie), 10 Uzmanlıklı Yetenek DAG (Kahn + FIFO) ve LIFO İstek Yığıtı.</p>
+                <div class="nav-pills">
+                    <a href="#modul-1" class="nav-pill">01 • Çekirdek Graf (50)</a>
+                    <a href="#modul-2" class="nav-pill">02 • 250 Kişilik Veri Seti</a>
+                    <a href="#modul-3" class="nav-pill">03 • Yetenek DAG (10 Alan)</a>
+                    <a href="#modul-4" class="nav-pill">04 • İstek Stack (LIFO)</a>
+                </div>
+            </div>
+            <div>
+                <button class="btn-red" onclick="triggerFullMemoryReset()">Tam Hafıza Sıfırla (Memory Reset)</button>
+            </div>
+        </div>
+
+        <!-- 4 ÖZET METRİK KARTI -->
+        <div class="metrics-grid">
+            <div class="metric-card">
+                <div class="metric-title">Çekirdek Graf (V / E)</div>
+                <div class="metric-value" id="metricCoreVE">50 / 0</div>
+                <div class="metric-sub">users_50.json • Adjacency List</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-title">Geniş Kariyer Veri Seti</div>
+                <div class="metric-value" id="metricWide250">250 Profil</div>
+                <div class="metric-sub" id="metricWideStatus">users_250.json • Sırasız (BS Kilitli)</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-title">Öğrenim Kuyruğu (FIFO)</div>
+                <div class="metric-value" id="metricQueueCount">0 Bekleyen</div>
+                <div class="metric-sub">Kahn Topolojik Sıralama</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-title">Bekleyen İstek Yığıtı (LIFO)</div>
+                <div class="metric-value" id="metricStackCount">0 İstek</div>
+                <div class="metric-sub" id="metricStackSub">Yığın Boş (Push Bekleniyor)</div>
+            </div>
+        </div>
+
+        <!-- ======================================================================= -->
+        <!-- MODÜL 1: 50 KİŞİLİK ÇEKİRDEK AĞ (YÖNSÜZ GRAF & SOSYAL ANALİTİK)         -->
+        <!-- ======================================================================= -->
+        <section id="modul-1" class="module-block">
+            <div class="module-header">
+                <div>
+                    <div class="module-kicker" style="color: var(--emerald);">🟢 MODÜL 1 • YÖNSÜZ GRAF (ADJACENCY LIST)</div>
+                    <h2>50 Kişilik Çekirdek Ağ Graf Analitiği</h2>
+                    <p>5 teknoloji sektöründen 50 uzman arasındaki doğrudan bağlantılar, kırmızı BFS en kısa yol rotası, dominant sektör filtreli 5-adalı DFS ve +5/+3/+3 öneri motoru.</p>
+                </div>
+                <div class="badge-group">
+                    <span class="status-badge" id="mod1ModeBadge">Mod: Nötr Görünüm</span>
+                    <span class="status-badge">Zaman: O(V + E)</span>
+                </div>
+            </div>
+
+            <div class="controls-bar">
+                <select id="m1StartSelect"></select>
+                <select id="m1TargetSelect"></select>
+                <button class="btn-red" onclick="runModule1Bfs()">BFS En Kısa Yol</button>
+                <button class="btn-emerald" onclick="runModule1DfsIslands()">DFS Sektörel Adalar</button>
+                <button class="btn-blue" onclick="loadModule1Recommendations()">Çok Kriterli Öneri Motoru</button>
+                <button class="btn-ghost" onclick="resetModule1Graph()">Reset</button>
+            </div>
+
+            <div class="legend-row">
+                <div class="legend-item"><span class="dot" style="background:#38bdf8;"></span> Ada 1: Yapay Zeka (10)</div>
+                <div class="legend-item"><span class="dot" style="background:#a855f7;"></span> Ada 2: Oyun (10)</div>
+                <div class="legend-item"><span class="dot" style="background:#10b981;"></span> Ada 3: Siber Güvenlik (10)</div>
+                <div class="legend-item"><span class="dot" style="background:#f59e0b;"></span> Ada 4: Backend (10)</div>
+                <div class="legend-item"><span class="dot" style="background:#ec4899;"></span> Ada 5: Gömülü (10)</div>
+            </div>
+
+            <div class="mod1-grid">
+                <div class="sub-panel">
+                    <div class="sub-title">
+                        <span>50 Düğümlü İnteraktif Graf Paneli (Tıklayarak Düğüm Seçin)</span>
+                        <span style="color:var(--blue);">users_50.json</span>
+                    </div>
+                    <canvas id="coreGraphCanvas" width="760" height="450"></canvas>
+                </div>
+
+                <div style="display:flex; flex-direction:column; gap:12px;">
+                    <div class="sub-panel">
+                        <div class="sub-title">
+                            <span>Seçili Düğüm ve Komşuluk Listesi (Adj[u])</span>
+                            <span class="pill" id="selectedNodeSector">-</span>
+                        </div>
+                        <div id="selectedNodeDetails" style="font-size:0.8rem;">
+                            Graf üzerinden bir düğüme tıklayın veya yukarıdan kullanıcı seçin.
+                        </div>
+                    </div>
+
+                    <div class="sub-panel">
+                        <div class="sub-title"><span>Algoritma İzleme ve Analiz Çıktısı</span></div>
+                        <div id="mod1TraceConsole" class="console-box">Sistem hazır. "BFS En Kısa Yol" (kırmızı rota) veya "DFS Sektörel Adalar" (5 izole ada animasyonu) butonunu çalıştırın.</div>
+                    </div>
+
+                    <div class="sub-panel">
+                        <div class="sub-title">
+                            <span>Çok Kriterli Öneri Sonuçları</span>
+                            <span style="color:var(--emerald);">Ortak Ark +5 | Dil +3 | STK +3</span>
+                        </div>
+                        <div id="mod1RecList" style="max-height:175px; overflow-y:auto;"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================================= -->
+        <!-- MODÜL 2: 250 KİŞİLİK GENİŞ AĞ (ARAMA, SIRALAMA & BENCHMARK)              -->
+        <!-- ======================================================================= -->
+        <section id="modul-2" class="module-block">
+            <div class="module-header">
+                <div>
+                    <div class="module-kicker" style="color: var(--blue);">🔵 MODÜL 2 • SIRALAMA VE ARAMA ALGORİTMALARI (250 PROFİL)</div>
+                    <h2>250 Kişilik Geniş Ağ Arama, Sıralama ve Benchmark</h2>
+                    <p>50 kişilik graftan tamamen bağımsız <code>users_250.json</code> veri seti üzerinde manuel MergeSort O(N log N), Kilitli Binary Search O(log N) ve Trie O(L) anlık isim araması.</p>
+                </div>
+                <div class="badge-group">
+                    <span class="status-badge" id="mod2SortBadge" style="color:var(--red);">Durum: Sırasız (Binary Search Pasif)</span>
+                    <span class="status-badge">users_250.json</span>
+                </div>
+            </div>
+
+            <div class="controls-bar">
+                <button class="btn-emerald" onclick="runModule2MergeSort()">[MergeSort ile Sırala]</button>
+                <input type="text" id="m2TrieInput" style="width:230px;" placeholder="Trie İsim Ara (Örn: Ayşe, Mehmet, Can)..." oninput="onModule2TrieSearch()" />
+                <input type="number" id="m2BinaryTarget" value="45" min="1" max="200" style="width:110px;" placeholder="Takipçi..." />
+                <button id="btnModule2BinarySearch" class="btn-blue" onclick="runModule2BinarySearch()" disabled>Binary Search</button>
+                <button class="btn-amber" onclick="runModule2ShuffleReset()">Shuffle / Reset</button>
+            </div>
+
+            <div class="mod2-grid">
+                <div class="sub-panel">
+                    <div class="sub-title">
+                        <span id="m2TableTitle">250 Kişilik Kullanıcı Listesi (Sırasız Ham Durum)</span>
+                        <span style="color:var(--emerald);">O(N log N)</span>
+                    </div>
+                    <div class="scroll-area">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Sıra</th>
+                                    <th>Ad Soyad</th>
+                                    <th>Sektör</th>
+                                    <th>Uzmanlık</th>
+                                    <th>Takipçi</th>
+                                </tr>
+                            </thead>
+                            <tbody id="m2UsersTableBody"></tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div style="display:flex; flex-direction:column; gap:12px;">
+                    <div class="sub-panel">
+                        <div class="sub-title">
+                            <span>Trie Önek Ağacı İzleyicisi — O(L)</span>
+                            <span id="m2TrieCountBadge" class="pill">250 Kayıt</span>
+                        </div>
+                        <div id="m2TrieTrace" class="console-box" style="max-height:95px;">[TRIE ROOT] 250 profil karakter düğümlerine indekslendi. Harf yazdıkça O(L) sürede filtrelenir.</div>
+                    </div>
+
+                    <div class="sub-panel">
+                        <div class="sub-title">
+                            <span>BS İzleme Günlüğü (Trace Console) — O(log N)</span>
+                            <span id="m2BsLockStatus" class="pill" style="background:#7f1d1d;">PASİF (DISABLED)</span>
+                        </div>
+                        <div id="m2BinaryTraceConsole" class="console-box" style="max-height:165px;">Binary Search butonu başlangıçta PASİF (Disabled) durumdadır. Aktifleştirmek için "[MergeSort ile Sırala]" butonuna basın.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================================= -->
+        <!-- MODÜL 3: YETENEK DAG & ÖĞRENİM KUYRUĞU (QUEUE - FIFO)                   -->
+        <!-- ======================================================================= -->
+        <section id="modul-3" class="module-block">
+            <div class="module-header">
+                <div>
+                    <div class="module-kicker" style="color: var(--amber);">🟡 MODÜL 3 • YÖNLÜ ÇEVRİMSİZ GRAF (DAG) + KAHN + QUEUE (FIFO)</div>
+                    <h2>10 Uzmanlık Alanlı Yetenek Hiyerarşisi ve Öğrenim Kuyruğu</h2>
+                    <p>Yapay Zeka, Oyun Dev, Siber Güvenlik, Backend, Gömülü, Mobil Dev, DevOps, Frontend, DBA ve Blokzincir rotaları için Kahn Topolojik Sıralama ve FIFO Dequeue akışı.</p>
+                </div>
+                <div class="badge-group">
+                    <span class="status-badge" id="mod3SpecBadge">Hedef: Seçilmedi</span>
+                    <span class="status-badge" id="mod3ProgressText">Tamamlanan: 0 / 0</span>
+                </div>
+            </div>
+
+            <div class="controls-bar">
+                <select id="m3SpecSelect" style="min-width:290px;">
+                    <option value="Yapay Zeka">1. Yapay Zeka (LLM & Doğal Dil İşleme)</option>
+                    <option value="Oyun Dev">2. Oyun Dev (3D Oyun Motoru & Shader)</option>
+                    <option value="Siber Güvenlik">3. Siber Güvenlik (Sızma Testi & SOC)</option>
+                    <option value="Backend">4. Backend (Yüksek Ölçekli Sistem Mimarı)</option>
+                    <option value="Gömülü">5. Gömülü (RTOS & Gömülü Sistem Uzmanı)</option>
+                    <option value="Mobil Dev">6. Mobil Dev (Cross-Platform Mobil Geliştirici)</option>
+                    <option value="DevOps">7. DevOps (Kubernetes & Cloud DevOps Lideri)</option>
+                    <option value="Frontend">8. Frontend (Modern Frontend & Performans)</option>
+                    <option value="DBA">9. DBA (Kurumsal Veritabanı Yöneticisi)</option>
+                    <option value="Blokzincir">10. Blokzincir (Akıllı Kontrat & Web3 Uzmanı)</option>
+                </select>
+                <button class="btn-blue" onclick="runModule3EnqueueRoadmap()">Topolojik Sırala & Kuyruğa Ekle</button>
+                <button class="btn-emerald" id="btnModule3Dequeue" onclick="runModule3DequeueStep()" disabled>Öğrenime Başla / Tamamladım (Dequeue)</button>
+            </div>
+
+            <div>
+                <div style="display:flex; justify-content:space-between; font-size:0.75rem; color:var(--text-muted); margin-bottom:5px;">
+                    <span>Kariyer Yol Haritası İlerleme Durumu (FIFO Dequeue)</span>
+                    <span id="m3PercentLabel">%0</span>
+                </div>
+                <div class="progress-track">
+                    <div class="progress-fill" id="m3ProgressBar"></div>
+                </div>
+            </div>
+
+            <div class="mod3-grid">
+                <div class="sub-panel">
+                    <div class="sub-title">
+                        <span>10 Uzmanlık Alanlı Dallanan DAG Ön Koşul Diyagramı</span>
+                        <span style="color:var(--amber);">In-Degree = 0 ➔ Uzmanlık</span>
+                    </div>
+                    <canvas id="skillDagCanvas" width="760" height="390"></canvas>
+                </div>
+
+                <div style="display:flex; flex-direction:column; gap:12px;">
+                    <div class="sub-panel">
+                        <div class="sub-title">
+                            <span>Öğrenim Kuyruğu — Queue (FIFO)</span>
+                            <span class="pill" id="m3QueueBadge">0 Ders</span>
+                        </div>
+                        <div id="m3QueueContainer" style="max-height:210px; overflow-y:auto;">
+                            <div style="font-size:0.78rem; color:var(--text-muted);">Hedef uzmanlık seçip "Topolojik Sırala & Kuyruğa Ekle" butonuna basın.</div>
+                        </div>
+                    </div>
+
+                    <div class="sub-panel">
+                        <div class="sub-title"><span>Kahn Algoritması Adım Günlüğü (In-Degree)</span></div>
+                        <div id="m3KahnTrace" class="console-box" style="max-height:135px;">Kahn algoritması çalıştırılmayı bekliyor.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================================= -->
+        <!-- MODÜL 4: İSTEK YÖNETİMİ PANELİ (STACK - LIFO)                           -->
+        <!-- ======================================================================= -->
+        <section id="modul-4" class="module-block">
+            <div class="module-header">
+                <div>
+                    <div class="module-kicker" style="color: var(--red);">🔴 MODÜL 4 • YIĞIN VERİ YAPISI - STACK (LIFO)</div>
+                    <h2>Bağlantı İsteği Yönetimi Paneli (Stack - LIFO)</h2>
+                    <p>Sağ paneldeki 3 aday kartından gönderilen takip istekleri sol paneldeki Stack (Son Giren İlk Çıkar) yığıtına Push edilir; yalnızca en üstteki (TOP) istek Pop edilerek işlenir.</p>
+                </div>
+                <div class="badge-group">
+                    <span class="status-badge" id="m4CountBadge">Yığıt Boyutu: 0</span>
+                    <span class="status-badge" id="m4AcceptedBadge" style="color:var(--emerald);">Kabul: 0</span>
+                    <span class="status-badge" id="m4RejectedBadge" style="color:var(--red);">Ret: 0</span>
+                </div>
+            </div>
+
+            <div class="mod4-grid">
+                <!-- SOL PANEL: GELEN İSTEK YIĞITI (STACK - LIFO) -->
+                <div class="sub-panel">
+                    <div class="sub-title">
+                        <span>SOL PANEL • İSTEK YIĞITI (STACK / LIFO)</span>
+                        <span class="pill" style="background:#78350f; color:#fde68a;">TOP = Pop Çıkışı</span>
+                    </div>
+
+                    <div class="controls-bar">
+                        <button class="btn-emerald" id="btnM4Accept" onclick="popModule4Request(true)" disabled>Kabul Et (Pop ✓)</button>
+                        <button class="btn-red" id="btnM4Reject" onclick="popModule4Request(false)" disabled>Reddet (Pop ✕)</button>
+                        <button class="btn-ghost" onclick="triggerFullMemoryReset()">Tam Hafıza Sıfırla (Memory Reset)</button>
+                    </div>
+
+                    <div id="m4StackList" style="min-height:150px; max-height:210px; overflow-y:auto;"></div>
+
+                    <div class="sub-title" style="margin-top:4px;"><span>Son Pop İşlemleri (Karar Geçmişi)</span></div>
+                    <div id="m4HistoryList" style="max-height:110px; overflow-y:auto; font-size:0.76rem; color:var(--text-muted);">Henüz işlem geçmişi yok.</div>
+                </div>
+
+                <!-- SAĞ PANEL: 3 ADAY KULLANICI KARTI (PUSH) -->
+                <div class="sub-panel">
+                    <div class="sub-title">
+                        <span>SAĞ PANEL • TAKİP İSTEĞİ GÖNDEREBİLECEK ADAY KARTLARI (3 PROFİL)</span>
+                        <span style="color:var(--blue);">Stack.Push()</span>
+                    </div>
+                    <div id="m4CandidateCards" style="display:flex; flex-direction:column; gap:10px;"></div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        const ISLAND_COLORS = {
+            1: "#38bdf8",
+            2: "#a855f7",
+            3: "#10b981",
+            4: "#f59e0b",
+            5: "#ec4899"
+        };
+
+        const SECTOR_BASE_COLORS = {
+            "Yapay Zeka": "#38bdf8",
+            "Oyun": "#a855f7",
+            "Siber Güvenlik": "#10b981",
+            "Backend": "#f59e0b",
+            "Gömülü": "#ec4899"
+        };
+
+        const CLUSTER_POSITIONS = {
+            "Yapay Zeka": { x: 185, y: 120 },
+            "Oyun": { x: 575, y: 120 },
+            "Siber Güvenlik": { x: 605, y: 335 },
+            "Backend": { x: 380, y: 235 },
+            "Gömülü": { x: 165, y: 335 }
+        };
+
+        let coreNodes = [];
+        let coreEdges = [];
+        let corePositions = {};
+        let selectedCoreNodeId = "U1";
+        let bfsPathNodeIds = new Set();
+        let bfsPathEdgeKeys = new Set();
+        let dfsNodeColorMap = {};
+        let dfsHighlightedEdges = new Set();
+        let dfsActiveNodeId = null;
+        let dfsAnimationTimer = null;
+
+        let dagNodes = [];
+        let dagEdges = [];
+        let dagNodeCoords = {};
+        let dagSubgraphIds = new Set();
+        let dagCompletedIds = new Set();
+        let dagHeadId = null;
+
+        const coreCanvas = document.getElementById("coreGraphCanvas");
+        const coreCtx = coreCanvas.getContext("2d");
+        const dagCanvas = document.getElementById("skillDagCanvas");
+        const dagCtx = dagCanvas.getContext("2d");
+
+        window.addEventListener("DOMContentLoaded", async () => {
+            await refreshAllModules();
+        });
+
+        async function refreshAllModules() {
+            await refreshTopMetrics();
+            await loadModule1Graph();
+            await loadModule2Users();
+            await loadModule3Dag();
+            await loadModule4State();
+        }
+
+        async function refreshTopMetrics() {
+            const res = await fetch("/api/summary");
+            const s = await res.json();
+
+            document.getElementById("metricCoreVE").textContent = `${s.coreUsersCount} / ${s.coreEdgesCount}`;
+            document.getElementById("metricWide250").textContent = `${s.wideUsersCount} Profil`;
+            document.getElementById("metricWideStatus").textContent = s.isWideSorted
+                ? "users_250.json • MergeSort Sıralı (BS Aktif)"
+                : "users_250.json • Sırasız (BS Pasif)";
+            document.getElementById("metricQueueCount").textContent = `${s.learningQueueCount} Bekleyen`;
+            document.getElementById("metricStackCount").textContent = `${s.pendingRequestsCount} İstek`;
+            document.getElementById("metricStackSub").textContent = s.pendingRequestsCount > 0
+                ? "TOP İstek Pop Bekliyor (LIFO)"
+                : "Yığın Boş (Push Bekleniyor)";
+        }
+
+        // =========================================================================
+        // MODÜL 1 FONKSİYONLARI
+        // =========================================================================
+        async function loadModule1Graph() {
+            const res = await fetch("/api/module1/graph");
+            const data = await res.json();
+            coreNodes = data.nodes;
+            coreEdges = data.edges;
+
+            computeCoreClusterCoords();
+            populateModule1Selects();
+            selectCoreNode(selectedCoreNodeId);
+        }
+
+        function computeCoreClusterCoords() {
+            corePositions = {};
+            const groups = {};
+            for (const n of coreNodes) {
+                if (!groups[n.sector]) groups[n.sector] = [];
+                groups[n.sector].push(n);
+            }
+
+            for (const sector in groups) {
+                const center = CLUSTER_POSITIONS[sector] || { x: 380, y: 225 };
+                const list = groups[sector];
+                const radius = sector === "Backend" ? 72 : 84;
+                list.forEach((node, idx) => {
+                    if (idx === 0) {
+                        corePositions[node.id] = { x: center.x, y: center.y };
+                    } else {
+                        const angle = ((idx - 1) / (list.length - 1)) * Math.PI * 2;
+                        corePositions[node.id] = {
+                            x: center.x + Math.cos(angle) * radius,
+                            y: center.y + Math.sin(angle) * radius
+                        };
+                    }
+                });
+            }
+        }
+
+        function populateModule1Selects() {
+            const s1 = document.getElementById("m1StartSelect");
+            const s2 = document.getElementById("m1TargetSelect");
+            const prev1 = s1.value || "U1";
+            const prev2 = s2.value || "U41";
+
+            s1.innerHTML = "";
+            s2.innerHTML = "";
+            for (const n of coreNodes) {
+                const label = `#${n.id.replace("U", "")} ${n.name} (${n.sector})`;
+                s1.innerHTML += `<option value="${n.id}">${label}</option>`;
+                s2.innerHTML += `<option value="${n.id}">${label}</option>`;
+            }
+            s1.value = prev1;
+            s2.value = prev2;
+        }
+
+        function drawCoreGraph() {
+            coreCtx.clearRect(0, 0, coreCanvas.width, coreCanvas.height);
+
+            // Ada başlıkları
+            coreCtx.font = "bold 10px Segoe UI";
+            coreCtx.fillStyle = "rgba(156, 163, 175, 0.7)";
+            coreCtx.textAlign = "center";
+            coreCtx.fillText("YAPAY ZEKA ADASI", 185, 22);
+            coreCtx.fillText("OYUN DEV ADASI", 575, 22);
+            coreCtx.fillText("BACKEND MERKEZ ADASI", 380, 145);
+            coreCtx.fillText("GÖMÜLÜ SİSTEMLER ADASI", 165, 438);
+            coreCtx.fillText("SİBER GÜVENLİK ADASI", 605, 438);
+
+            // Kenarları çiz
+            for (const edge of coreEdges) {
+                const p1 = corePositions[edge.sourceId];
+                const p2 = corePositions[edge.targetId];
+                if (!p1 || !p2) continue;
+
+                const k1 = `${edge.sourceId}|${edge.targetId}`;
+                const k2 = `${edge.targetId}|${edge.sourceId}`;
+                const isBfs = bfsPathEdgeKeys.has(k1) || bfsPathEdgeKeys.has(k2);
+                const isDfs = dfsHighlightedEdges.has(k1) || dfsHighlightedEdges.has(k2);
+
+                coreCtx.beginPath();
+                coreCtx.moveTo(p1.x, p1.y);
+                coreCtx.lineTo(p2.x, p2.y);
+
+                if (isBfs) {
+                    coreCtx.strokeStyle = "#ef4444"; // Kırmızı BFS En Kısa Yol
+                    coreCtx.lineWidth = 3.6;
+                } else if (isDfs) {
+                    const c = dfsNodeColorMap[edge.sourceId] || "#10b981";
+                    coreCtx.strokeStyle = c;
+                    coreCtx.lineWidth = 2.6;
+                } else {
+                    coreCtx.strokeStyle = edge.isBridge ? "rgba(148,163,184,0.16)" : "rgba(148,163,184,0.28)";
+                    coreCtx.lineWidth = 1.1;
+                }
+                coreCtx.stroke();
+            }
+
+            // Düğümleri çiz
+            for (const n of coreNodes) {
+                const pos = corePositions[n.id];
+                if (!pos) continue;
+
+                const isSelected = selectedCoreNodeId === n.id;
+                const isBfsNode = bfsPathNodeIds.has(n.id);
+                const isDfsPulse = dfsActiveNodeId === n.id;
+                const fill = dfsNodeColorMap[n.id] || SECTOR_BASE_COLORS[n.sector] || "#38bdf8";
+                const r = 10;
+
+                if (isSelected || isBfsNode || isDfsPulse) {
+                    coreCtx.beginPath();
+                    coreCtx.arc(pos.x, pos.y, r + 6, 0, Math.PI * 2);
+                    coreCtx.fillStyle = isBfsNode ? "rgba(239, 68, 68, 0.35)" : "rgba(255, 255, 255, 0.25)";
+                    coreCtx.fill();
+                }
+
+                coreCtx.beginPath();
+                coreCtx.arc(pos.x, pos.y, r, 0, Math.PI * 2);
+                coreCtx.fillStyle = isBfsNode ? "#ef4444" : fill;
+                coreCtx.fill();
+                coreCtx.lineWidth = isSelected ? 2.5 : 1.3;
+                coreCtx.strokeStyle = "#ffffff";
+                coreCtx.stroke();
+
+                coreCtx.fillStyle = "#f9fafb";
+                coreCtx.font = "bold 9px Segoe UI";
+                coreCtx.textAlign = "center";
+                coreCtx.fillText(n.id, pos.x, pos.y + 3);
+            }
+        }
+
+        coreCanvas.addEventListener("mousedown", (e) => {
+            const rect = coreCanvas.getBoundingClientRect();
+            const mx = (e.clientX - rect.left) * (coreCanvas.width / rect.width);
+            const my = (e.clientY - rect.top) * (coreCanvas.height / rect.height);
+
+            for (const n of coreNodes) {
+                const pos = corePositions[n.id];
+                if (Math.hypot(mx - pos.x, my - pos.y) <= 15) {
+                    document.getElementById("m1StartSelect").value = n.id;
+                    selectCoreNode(n.id);
+                    break;
+                }
+            }
+        });
+
+        async function selectCoreNode(userId) {
+            selectedCoreNodeId = userId;
+            const node = coreNodes.find(x => x.id === userId);
+            if (node) {
+                document.getElementById("selectedNodeSector").textContent = node.sector;
+                document.getElementById("selectedNodeDetails").innerHTML =
+                    `<strong>${node.id} • ${node.name}</strong> (${node.title})<br/>` +
+                    `<span style="color:var(--text-muted);">Diller:</span> ${node.programmingLanguages.join(", ")} | ` +
+                    `<span style="color:var(--text-muted);">STK/Kulüp:</span> ${node.organizations.join(", ")}<br/>` +
+                    `<span style="color:var(--emerald);">Adj[${node.id}] (${node.connectionCount} Komşu):</span> ${node.neighborLabels.join(", ")}`;
+            }
+            drawCoreGraph();
+            await loadModule1Recommendations();
+        }
+
+        async function runModule1Bfs() {
+            if (dfsAnimationTimer) clearInterval(dfsAnimationTimer);
+            const startId = document.getElementById("m1StartSelect").value;
+            const targetId = document.getElementById("m1TargetSelect").value;
+
+            const res = await fetch(`/api/module1/bfs?startId=${startId}&targetId=${targetId}`);
+            const data = await res.json();
+
+            bfsPathNodeIds.clear();
+            bfsPathEdgeKeys.clear();
+            dfsNodeColorMap = {};
+            dfsHighlightedEdges.clear();
+            dfsActiveNodeId = null;
+
+            if (!data.found) {
+                drawCoreGraph();
+                document.getElementById("mod1TraceConsole").textContent = "Seçilen iki düğüm arasında BFS rotası bulunamadı.";
+                return;
+            }
+
+            for (let i = 0; i < data.path.length; i++) {
+                bfsPathNodeIds.add(data.path[i].id);
+                if (i > 0) {
+                    bfsPathEdgeKeys.add(`${data.path[i - 1].id}|${data.path[i].id}`);
+                }
+            }
+
+            document.getElementById("mod1ModeBadge").textContent = `Mod: BFS En Kısa Yol (${data.hopCount} Kenar)`;
+            const chain = data.path.map(p => `${p.id} ${p.name} [${p.sector}]`).join(" ➔ ");
+            document.getElementById("mod1TraceConsole").textContent =
+                `[BFS O(V+E)] En Kısa Rota (${data.hopCount} Adım - Kırmızı Vurgulu):\n${chain}`;
+            drawCoreGraph();
+        }
+
+        async function runModule1DfsIslands() {
+            if (dfsAnimationTimer) clearInterval(dfsAnimationTimer);
+            const startId = document.getElementById("m1StartSelect").value;
+
+            const res = await fetch(`/api/module1/dfs-islands?startId=${startId}`);
+            const data = await res.json();
+
+            bfsPathNodeIds.clear();
+            bfsPathEdgeKeys.clear();
+            dfsNodeColorMap = {};
+            dfsHighlightedEdges.clear();
+            dfsActiveNodeId = null;
+            drawCoreGraph();
+
+            document.getElementById("mod1ModeBadge").textContent = `Mod: DFS Sektörel Adalar (${data.islandCount} Ada)`;
+            const consoleEl = document.getElementById("mod1TraceConsole");
+            consoleEl.textContent =
+                `DFS Sektörel Adalar Tespiti: ${data.islandCount} Bağlı Ada\n` +
+                `Sektörler arası ${data.filteredBridgeEdgesCount} köprü kenar filtrelendi. Animasyon başlatılıyor...\n`;
+
+            let idx = 0;
+            dfsAnimationTimer = setInterval(() => {
+                if (idx >= data.animationSteps.length) {
+                    clearInterval(dfsAnimationTimer);
+                    dfsActiveNodeId = null;
+                    drawCoreGraph();
+                    consoleEl.textContent += `\n--- ADA ÖZETLERİ ---\n` + data.islandSummaries.join("\n");
+                    consoleEl.scrollTop = consoleEl.scrollHeight;
+                    return;
+                }
+
+                const step = data.animationSteps[idx];
+                dfsNodeColorMap[step.toNodeId] = ISLAND_COLORS[step.islandIndex] || "#38bdf8";
+                dfsActiveNodeId = step.toNodeId;
+
+                if (step.fromNodeId) {
+                    dfsHighlightedEdges.add(`${step.fromNodeId}|${step.toNodeId}`);
+                }
+
+                if (step.isBacktrackJump) {
+                    consoleEl.textContent += `[BACKTRACK ➔ ADA ${step.islandIndex}: ${step.islandSector}] Başlangıç: ${step.toNodeId}\n`;
+                    consoleEl.scrollTop = consoleEl.scrollHeight;
+                }
+
+                drawCoreGraph();
+                idx++;
+            }, 95);
+        }
+
+        async function loadModule1Recommendations() {
+            const userId = document.getElementById("m1StartSelect").value || selectedCoreNodeId;
+            const res = await fetch(`/api/module1/recommendations/${userId}`);
+            const recs = await res.json();
+
+            const box = document.getElementById("mod1RecList");
+            if (recs.length === 0) {
+                box.innerHTML = `<div style="font-size:0.78rem; color:var(--text-muted);">Yeni öneri adayı bulunamadı.</div>`;
+                return;
+            }
+
+            box.innerHTML = recs.map(r => `
+                    <div class="rec-row">
+                        <div>
+                            <strong>${r.id} ${r.name}</strong> <span class="pill">${r.sector}</span>
+                            <div style="font-size:0.71rem; color:var(--text-muted);">
+                                Ortak Ark: ${r.commonFriendsCount} (+${r.commonFriendsCount * 5}) •
+                                Ortak Dil: ${r.commonLanguagesCount} (+${r.commonLanguagesCount * 3}) •
+                                Ortak STK: ${r.commonOrganizationsCount} (+${r.commonOrganizationsCount * 3})
+                            </div>
+                        </div>
+                        <strong style="color:var(--emerald);">${r.totalScore} Puan</strong>
+                    </div>
+                `).join("");
+        }
+
+        function resetModule1Graph() {
+            if (dfsAnimationTimer) clearInterval(dfsAnimationTimer);
+            bfsPathNodeIds.clear();
+            bfsPathEdgeKeys.clear();
+            dfsNodeColorMap = {};
+            dfsHighlightedEdges.clear();
+            dfsActiveNodeId = null;
+            document.getElementById("mod1ModeBadge").textContent = "Mod: Nötr Görünüm";
+            document.getElementById("mod1TraceConsole").textContent = "Graf başlangıçtaki nötr görünümüne sıfırlandı.";
+            drawCoreGraph();
+        }
+
+        // =========================================================================
+        // MODÜL 2 FONKSİYONLARI (250 KİŞİLİK VERİ SETİ)
+        // =========================================================================
+        async function loadModule2Users() {
+            const res = await fetch("/api/module2/users");
+            const data = await res.json();
+            updateModule2SortLock(data.isSorted);
+            renderModule2Table(data.users.slice(0, 25));
+        }
+
+        function updateModule2SortLock(isSorted) {
+            const badge = document.getElementById("mod2SortBadge");
+            const bsBtn = document.getElementById("btnModule2BinarySearch");
+            const bsPill = document.getElementById("m2BsLockStatus");
+
+            if (isSorted) {
+                badge.textContent = "Durum: MergeSort Sıralı (BS Aktif)";
+                badge.style.color = "#10b981";
+                bsBtn.disabled = false;
+                bsPill.textContent = "AKTİF (ENABLED)";
+                bsPill.style.background = "#065f46";
+            } else {
+                badge.textContent = "Durum: Sırasız (Binary Search Pasif)";
+                badge.style.color = "#ef4444";
+                bsBtn.disabled = true;
+                bsPill.textContent = "PASİF (DISABLED)";
+                bsPill.style.background = "#7f1d1d";
+            }
+        }
+
+        function renderModule2Table(rows) {
+            const tbody = document.getElementById("m2UsersTableBody");
+            tbody.innerHTML = rows.map(u => `
+                    <tr>
+                        <td><strong>#${u.rank || "-"}</strong></td>
+                        <td><strong>${u.name}</strong><div style="font-size:0.7rem; color:var(--text-muted);">${u.id}</div></td>
+                        <td><span class="pill">${u.sector}</span></td>
+                        <td>${u.title}</td>
+                        <td><strong style="color:var(--blue);">${u.followerCount}</strong></td>
+                    </tr>
+                `).join("");
+        }
+
+        async function runModule2MergeSort() {
+            const res = await fetch("/api/module2/mergesort", { method: "POST" });
+            const data = await res.json();
+
+            updateModule2SortLock(data.isSorted);
+            document.getElementById("m2TableTitle").textContent = "MergeSort ile Sıralanmış Top 10 Lider Tablosu";
+            renderModule2Table(data.top10);
+            document.getElementById("m2BinaryTraceConsole").textContent =
+                "MergeSort O(N log N) tamamlandı. Top 10 Lider Tablosu listelendi ve Binary Search butonu AKTİF edildi.";
+            await refreshTopMetrics();
+        }
+
+        async function runModule2BinarySearch() {
+            const target = document.getElementById("m2BinaryTarget").value;
+            const res = await fetch(`/api/module2/binary-search?targetFollowers=${target}`);
+            const data = await res.json();
+
+            const box = document.getElementById("m2BinaryTraceConsole");
+            if (data.isLocked) {
+                box.textContent = data.message;
+                return;
+            }
+
+            const matchedText = data.isFound
+                ? "\nBulunan Profiller: " + data.matchedUsers.map(u => `${u.name} (${u.id} - ${u.followerCount} takipçi)`).join(", ")
+                : "";
+            box.textContent = `${data.traceLogs.join("\n")}\n\n[SONUÇ] ${data.message}${matchedText}`;
+        }
+
+        async function onModule2TrieSearch() {
+            const prefix = document.getElementById("m2TrieInput").value;
+            const res = await fetch(`/api/module2/trie?prefix=${encodeURIComponent(prefix)}`);
+            const matches = await res.json();
+
+            document.getElementById("m2TrieCountBadge").textContent = `${matches.length} Eşleşme`;
+            document.getElementById("m2TrieTrace").textContent = prefix.trim() === ""
+                ? `[TRIE ROOT] 250 profil hazır. Arama çubuğuna karakter girdikçe O(L) sürede filtrelenir.`
+                : `[TRIE O(L)] Önek: "${prefix}" (Uzunluk L=${prefix.length}) ➔ ${matches.length} profil bulundu.`;
+
+            const formatted = matches.slice(0, 25).map((u, i) => ({
+                rank: i + 1,
+                id: u.id,
+                name: u.name,
+                sector: u.sector,
+                title: u.title,
+                followerCount: u.followerCount
+            }));
+            document.getElementById("m2TableTitle").textContent = prefix.trim() === ""
+                ? "250 Kişilik Kullanıcı Listesi"
+                : `Trie Anlık Arama Sonuçları ("${prefix}")`;
+            renderModule2Table(formatted);
+        }
+
+        async function runModule2ShuffleReset() {
+            const res = await fetch("/api/module2/shuffle-reset", { method: "POST" });
+            const data = await res.json();
+
+            document.getElementById("m2TrieInput").value = "";
+            document.getElementById("m2BinaryTarget").value = "45";
+            updateModule2SortLock(data.isSorted);
+            document.getElementById("m2TableTitle").textContent = "250 Kişilik Kullanıcı Listesi (Karıştırılmış Durum)";
+            document.getElementById("m2BinaryTraceConsole").textContent = data.message;
+            await loadModule2Users();
+            await refreshTopMetrics();
+        }
+
+        // =========================================================================
+        // MODÜL 3 FONKSİYONLARI (YETENEK DAG & FIFO ÖĞRENİM KUYRUĞU)
+        // =========================================================================
+        async function loadModule3Dag() {
+            const res = await fetch("/api/module3/dag");
+            const data = await res.json();
+            dagNodes = data.nodes;
+            dagEdges = data.edges;
+
+            computeDagLayout();
+            drawSkillDag();
+            updateModule3Progress(data.completedSteps, data.totalSteps, data.activeSpecialization);
+            renderModule3Queue(data.queueItems || []);
+        }
+
+        function computeDagLayout() {
+            dagNodeCoords = {};
+            const tiers = { 0: [], 1: [], 2: [], 3: [] };
+            for (const n of dagNodes) {
+                tiers[n.tier].push(n);
+            }
+
+            const colX = [95, 290, 485, 665];
+            for (let t = 0; t <= 3; t++) {
+                const list = tiers[t];
+                const stepY = dagCanvas.height / (list.length + 1);
+                list.forEach((node, idx) => {
+                    dagNodeCoords[node.skillId] = {
+                        x: colX[t],
+                        y: stepY * (idx + 1)
+                    };
+                });
+            }
+        }
+
+        function drawSkillDag() {
+            dagCtx.clearRect(0, 0, dagCanvas.width, dagCanvas.height);
+
+            const headers = ["TEMEL ÇEKİRDEK", "ARA YETKİNLİK", "İLERİ MODÜL", "10 HEDEF UZMANLIK"];
+            const colX = [95, 290, 485, 665];
+            dagCtx.font = "bold 9px Segoe UI";
+            dagCtx.fillStyle = "#9ca3af";
+            dagCtx.textAlign = "center";
+            for (let i = 0; i < 4; i++) {
+                dagCtx.fillText(headers[i], colX[i], 16);
+            }
+
+            // Yönlü okları çiz
+            for (const e of dagEdges) {
+                const p1 = dagNodeCoords[e.sourceId];
+                const p2 = dagNodeCoords[e.targetId];
+                if (!p1 || !p2) continue;
+
+                const isSub = dagSubgraphIds.has(e.sourceId) && dagSubgraphIds.has(e.targetId);
+                dagCtx.beginPath();
+                dagCtx.moveTo(p1.x + 48, p1.y);
+                dagCtx.lineTo(p2.x - 48, p2.y);
+                dagCtx.strokeStyle = isSub ? "#f59e0b" : "rgba(148,163,184,0.22)";
+                dagCtx.lineWidth = isSub ? 2.2 : 1;
+                dagCtx.stroke();
+            }
+
+            // Düğüm kutularını çiz
+            for (const n of dagNodes) {
+                const pos = dagNodeCoords[n.skillId];
+                if (!pos) continue;
+
+                const w = 104;
+                const h = 26;
+                const isDone = dagCompletedIds.has(n.skillId);
+                const isHead = dagHeadId === n.skillId;
+                const isInPath = dagSubgraphIds.has(n.skillId);
+
+                dagCtx.fillStyle = isDone ? "#065f46" : (isHead ? "#0369a1" : (isInPath ? "#78350f" : "#111827"));
+                dagCtx.strokeStyle = isDone ? "#10b981" : (isHead ? "#38bdf8" : (isInPath ? "#f59e0b" : "#374151"));
+                dagCtx.lineWidth = isInPath || isDone ? 1.8 : 1;
+
+                dagCtx.beginPath();
+                dagCtx.roundRect(pos.x - w / 2, pos.y - h / 2, w, h, 5);
+                dagCtx.fill();
+                dagCtx.stroke();
+
+                dagCtx.fillStyle = "#f9fafb";
+                dagCtx.font = "bold 8.5px Segoe UI";
+                dagCtx.textAlign = "center";
+                const shortLabel = n.isSpecialization ? n.sector : n.skillName.substring(0, 17);
+                dagCtx.fillText(shortLabel, pos.x, pos.y + 3);
+            }
+        }
+
+        async function runModule3EnqueueRoadmap() {
+            const spec = document.getElementById("m3SpecSelect").value;
+            const res = await fetch(`/api/module3/enqueue-roadmap?specialization=${encodeURIComponent(spec)}`, { method: "POST" });
+            const data = await res.json();
+
+            dagCompletedIds.clear();
+            dagSubgraphIds = new Set(data.queueItems.map(x => x.skillId));
+            dagHeadId = data.queueItems.length > 0 ? data.queueItems[0].skillId : null;
+
+            drawSkillDag();
+            updateModule3Progress(data.completedSteps, data.totalSteps, data.targetSpecialization);
+            renderModule3Queue(data.queueItems);
+            document.getElementById("m3KahnTrace").textContent = data.traceSteps.join("\n");
+            await refreshTopMetrics();
+        }
+
+        async function runModule3DequeueStep() {
+            const res = await fetch("/api/module3/dequeue-step", { method: "POST" });
+            if (!res.ok) return;
+            const data = await res.json();
+
+            dagCompletedIds.add(data.completedSkill.skillId);
+            dagHeadId = data.remainingQueue.length > 0 ? data.remainingQueue[0].skillId : null;
+
+            drawSkillDag();
+            updateModule3Progress(data.completedSteps, data.totalSteps, null);
+            renderModule3Queue(data.remainingQueue);
+            document.getElementById("m3KahnTrace").textContent +=
+                `\n[DEQUEUE] Tamamlandı: ${data.completedSkill.skillId} - ${data.completedSkill.skillName}`;
+            await refreshTopMetrics();
+        }
+
+        function updateModule3Progress(completed, total, specName) {
+            if (specName) {
+                document.getElementById("mod3SpecBadge").textContent = `Hedef: ${specName}`;
+            }
+            document.getElementById("mod3ProgressText").textContent = `Tamamlanan: ${completed} / ${total}`;
+            const pct = total > 0 ? Math.round((completed / total) * 100) : 0;
+            document.getElementById("m3PercentLabel").textContent = `%${pct}`;
+            document.getElementById("m3ProgressBar").style.width = `${pct}%`;
+        }
+
+        function renderModule3Queue(items) {
+            const box = document.getElementById("m3QueueContainer");
+            const btn = document.getElementById("btnModule3Dequeue");
+            document.getElementById("m3QueueBadge").textContent = `${items.length} Ders`;
+
+            if (items.length === 0) {
+                btn.disabled = true;
+                box.innerHTML = `<div style="font-size:0.78rem; color:var(--emerald);">Kuyruk boş veya tüm ders basamakları FIFO sırasıyla tamamlandı!</div>`;
+                return;
+            }
+
+            btn.disabled = false;
+            box.innerHTML = items.map((s, idx) => `
+                    <div class="queue-item ${idx === 0 ? "head" : ""}">
+                        <div>
+                            <strong>${idx + 1}. [${s.skillId}] ${s.skillName}</strong>
+                            <div style="font-size:0.7rem; color:var(--text-muted);">${s.sector}</div>
+                        </div>
+                        <span class="pill" style="background:${idx === 0 ? "#065f46" : "#1f2937"};">
+                            ${idx === 0 ? "KUYRUK BAŞI (FRONT)" : "Sırada"}
+                        </span>
+                    </div>
+                `).join("");
+        }
+
+        // =========================================================================
+        // MODÜL 4 FONKSİYONLARI (İSTEK YÖNETİMİ - LIFO STACK)
+        // =========================================================================
+        async function loadModule4State() {
+            const res = await fetch("/api/module4/state");
+            const data = await res.json();
+
+            document.getElementById("m4CountBadge").textContent = `Yığıt Boyutu: ${data.stackItems.length}`;
+            document.getElementById("m4AcceptedBadge").textContent = `Kabul: ${data.acceptedCount}`;
+            document.getElementById("m4RejectedBadge").textContent = `Ret: ${data.rejectedCount}`;
+
+            // Sağ panel: 3 aday kartı
+            const cardsBox = document.getElementById("m4CandidateCards");
+            cardsBox.innerHTML = data.candidates.map(c => `
+                    <div class="candidate-card">
+                        <div>
+                            <strong>${c.name}</strong> <span class="pill">${c.sector}</span>
+                            <div style="font-size:0.75rem; color:var(--text-muted); margin-top:2px;">
+                                ${c.title} • ${c.skills.join(", ")} • ${c.followerCount} takipçi
+                            </div>
+                        </div>
+                        <button class="btn-blue" onclick="pushModule4Request('${c.candidateId}')">İstek Gönder</button>
+                    </div>
+                `).join("");
+
+            // Sol panel: LIFO Yığıt
+            const stackBox = document.getElementById("m4StackList");
+            const hasItems = data.stackItems.length > 0;
+            document.getElementById("btnM4Accept").disabled = !hasItems;
+            document.getElementById("btnM4Reject").disabled = !hasItems;
+
+            stackBox.innerHTML = !hasItems
+                ? `<div style="padding:18px; text-align:center; color:var(--text-muted); font-size:0.8rem;">İstek Yığıtı (Stack) şu an boş. Sağdaki kartlardan "İstek Gönder" butonuna basarak Push yapın.</div>`
+                : data.stackItems.map((item, idx) => `
+                        <div class="stack-card ${idx === 0 ? "top" : ""}">
+                            <div>
+                                <strong>${item.requestId}</strong> • ${item.senderName}
+                                <div style="font-size:0.7rem; color:var(--text-muted);">Hedef: ${item.targetName}</div>
+                            </div>
+                            ${idx === 0 ? `<span class="pill" style="background:#b45309; color:#fff;">TOP (LIFO)</span>` : `<span class="pill">Alt Katman</span>`}
+                        </div>
+                    `).join("");
+
+            // Karar geçmişi
+            const histBox = document.getElementById("m4HistoryList");
+            histBox.innerHTML = data.historyItems.length === 0
+                ? "Henüz işlem geçmişi yok."
+                : data.historyItems.map(h => `
+                        <div style="padding:4px 0; border-bottom:1px solid #1f2937;">
+                            <strong>${h.requestId}</strong> • ${h.senderName} ➔
+                            <span style="color:${h.status === "Kabul Edildi" ? "#10b981" : "#ef4444"}; font-weight:600;">${h.status}</span>
+                        </div>
+                    `).join("");
+        }
+
+        async function pushModule4Request(candidateId) {
+            await fetch(`/api/module4/push?candidateId=${candidateId}`, { method: "POST" });
+            await loadModule4State();
+            await refreshTopMetrics();
+        }
+
+        async function popModule4Request(accept) {
+            await fetch(`/api/module4/pop?accept=${accept}`, { method: "POST" });
+            await loadModule4State();
+            await loadModule1Graph();
+            await refreshTopMetrics();
+        }
+
+        // =========================================================================
+        // TAM HAFIZA SIFIRLAMA (FULL MEMORY RESET)
+        // =========================================================================
+        async function triggerFullMemoryReset() {
+            const res = await fetch("/api/system/full-memory-reset", { method: "POST" });
+            const data = await res.json();
+
+            bfsPathNodeIds.clear();
+            bfsPathEdgeKeys.clear();
+            dfsNodeColorMap = {};
+            dfsHighlightedEdges.clear();
+            dfsActiveNodeId = null;
+            dagSubgraphIds.clear();
+            dagCompletedIds.clear();
+            dagHeadId = null;
+            document.getElementById("m2TrieInput").value = "";
+            document.getElementById("m2TableTitle").textContent = "250 Kişilik Kullanıcı Listesi (Sırasız Ham Durum)";
+
+            await refreshAllModules();
+            document.getElementById("mod1TraceConsole").textContent = data.message;
+        }
+    </script>
+</body>
+</html>

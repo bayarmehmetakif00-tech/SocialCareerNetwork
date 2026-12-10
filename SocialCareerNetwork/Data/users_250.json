@@ -1,0 +1,3752 @@
+﻿[
+  {
+    "Id": "P-001",
+    "Name": "Ay\u015Fe Kurt",
+    "Sector": "Yapay Zeka",
+    "Title": "Veri Bilimci",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 18
+  },
+  {
+    "Id": "P-002",
+    "Name": "Mehmet Y\u0131ld\u0131z",
+    "Sector": "Oyun",
+    "Title": "Grafik Programc\u0131s\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 30
+  },
+  {
+    "Id": "P-003",
+    "Name": "Zeynep Arslan",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "SOC Lideri",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 88
+  },
+  {
+    "Id": "P-004",
+    "Name": "Can Karaca",
+    "Sector": "Backend",
+    "Title": "Da\u011F\u0131t\u0131k Sistem Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 95
+  },
+  {
+    "Id": "P-005",
+    "Name": "Hande Ta\u015F",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "RTOS M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 88
+  },
+  {
+    "Id": "P-006",
+    "Name": "Ceren Aksoy",
+    "Sector": "Yapay Zeka",
+    "Title": "ML M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 10
+  },
+  {
+    "Id": "P-007",
+    "Name": "Defne \u00C7elik",
+    "Sector": "Oyun",
+    "Title": "Oyun Motoru Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 65
+  },
+  {
+    "Id": "P-008",
+    "Name": "Ezgi Yavuz",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "S\u0131zma Testi Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 82
+  },
+  {
+    "Id": "P-009",
+    "Name": "Asl\u0131 Keskin",
+    "Sector": "Backend",
+    "Title": "API Mimar\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 61
+  },
+  {
+    "Id": "P-010",
+    "Name": "B\u00FC\u015Fra Do\u011Fan",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "IoT Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 37
+  },
+  {
+    "Id": "P-011",
+    "Name": "Ahmet Demir",
+    "Sector": "Yapay Zeka",
+    "Title": "Veri Bilimci",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 87
+  },
+  {
+    "Id": "P-012",
+    "Name": "Emre Ko\u00E7",
+    "Sector": "Oyun",
+    "Title": "Grafik Programc\u0131s\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 21
+  },
+  {
+    "Id": "P-013",
+    "Name": "Elif \u00D6zkan",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "SOC Lideri",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 41
+  },
+  {
+    "Id": "P-014",
+    "Name": "Burak G\u00FCne\u015F",
+    "Sector": "Backend",
+    "Title": "Da\u011F\u0131t\u0131k Sistem Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 50
+  },
+  {
+    "Id": "P-015",
+    "Name": "Selin Y\u0131lmaz",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "RTOS M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 15
+  },
+  {
+    "Id": "P-016",
+    "Name": "Caner Erdo\u011Fan",
+    "Sector": "Yapay Zeka",
+    "Title": "ML M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 32
+  },
+  {
+    "Id": "P-017",
+    "Name": "Merve Kaplan",
+    "Sector": "Oyun",
+    "Title": "Oyun Motoru Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 50
+  },
+  {
+    "Id": "P-018",
+    "Name": "Kerem \u015Eahin",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "S\u0131zma Testi Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 14
+  },
+  {
+    "Id": "P-019",
+    "Name": "Deniz Ayd\u0131n",
+    "Sector": "Backend",
+    "Title": "API Mimar\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 52
+  },
+  {
+    "Id": "P-020",
+    "Name": "Ece Korkmaz",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "IoT Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 76
+  },
+  {
+    "Id": "P-021",
+    "Name": "Kaan \u00C7etin",
+    "Sector": "Yapay Zeka",
+    "Title": "Veri Bilimci",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 5
+  },
+  {
+    "Id": "P-022",
+    "Name": "\u0130rem \u015Eim\u015Fek",
+    "Sector": "Oyun",
+    "Title": "Grafik Programc\u0131s\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 86
+  },
+  {
+    "Id": "P-023",
+    "Name": "Tolga Polat",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "SOC Lideri",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 40
+  },
+  {
+    "Id": "P-024",
+    "Name": "Buse \u00D6zdemir",
+    "Sector": "Backend",
+    "Title": "Da\u011F\u0131t\u0131k Sistem Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 78
+  },
+  {
+    "Id": "P-025",
+    "Name": "Onur Tekin",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "RTOS M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 27
+  },
+  {
+    "Id": "P-026",
+    "Name": "Dilara Kurt",
+    "Sector": "Yapay Zeka",
+    "Title": "ML M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 60
+  },
+  {
+    "Id": "P-027",
+    "Name": "Mert Y\u0131ld\u0131z",
+    "Sector": "Oyun",
+    "Title": "Oyun Motoru Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 79
+  },
+  {
+    "Id": "P-028",
+    "Name": "O\u011Fuzhan Arslan",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "S\u0131zma Testi Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 5
+  },
+  {
+    "Id": "P-029",
+    "Name": "Seda Karaca",
+    "Sector": "Backend",
+    "Title": "API Mimar\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 18
+  },
+  {
+    "Id": "P-030",
+    "Name": "Hakan Ta\u015F",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "IoT Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 72
+  },
+  {
+    "Id": "P-031",
+    "Name": "Gamze Aksoy",
+    "Sector": "Yapay Zeka",
+    "Title": "Veri Bilimci",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 16
+  },
+  {
+    "Id": "P-032",
+    "Name": "Alperen \u00C7elik",
+    "Sector": "Oyun",
+    "Title": "Grafik Programc\u0131s\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 14
+  },
+  {
+    "Id": "P-033",
+    "Name": "Nisa Yavuz",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "SOC Lideri",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 4
+  },
+  {
+    "Id": "P-034",
+    "Name": "Bar\u0131\u015F Keskin",
+    "Sector": "Backend",
+    "Title": "Da\u011F\u0131t\u0131k Sistem Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 75
+  },
+  {
+    "Id": "P-035",
+    "Name": "Sinan Do\u011Fan",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "RTOS M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 11
+  },
+  {
+    "Id": "P-036",
+    "Name": "Furkan Demir",
+    "Sector": "Yapay Zeka",
+    "Title": "ML M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 56
+  },
+  {
+    "Id": "P-037",
+    "Name": "Gizem Ko\u00E7",
+    "Sector": "Oyun",
+    "Title": "Oyun Motoru Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 28
+  },
+  {
+    "Id": "P-038",
+    "Name": "Yusuf \u00D6zkan",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "S\u0131zma Testi Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 45
+  },
+  {
+    "Id": "P-039",
+    "Name": "Melis G\u00FCne\u015F",
+    "Sector": "Backend",
+    "Title": "API Mimar\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 12
+  },
+  {
+    "Id": "P-040",
+    "Name": "Taha Y\u0131lmaz",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "IoT Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 31
+  },
+  {
+    "Id": "P-041",
+    "Name": "Asl\u0131han Erdo\u011Fan",
+    "Sector": "Yapay Zeka",
+    "Title": "Veri Bilimci",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 34
+  },
+  {
+    "Id": "P-042",
+    "Name": "Batuhan Kaplan",
+    "Sector": "Oyun",
+    "Title": "Grafik Programc\u0131s\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 82
+  },
+  {
+    "Id": "P-043",
+    "Name": "Ebrar \u015Eahin",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "SOC Lideri",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 58
+  },
+  {
+    "Id": "P-044",
+    "Name": "Serkan Ayd\u0131n",
+    "Sector": "Backend",
+    "Title": "Da\u011F\u0131t\u0131k Sistem Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 30
+  },
+  {
+    "Id": "P-045",
+    "Name": "Arda Korkmaz",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "RTOS M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 54
+  },
+  {
+    "Id": "P-046",
+    "Name": "Beyza \u00C7etin",
+    "Sector": "Yapay Zeka",
+    "Title": "ML M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 12
+  },
+  {
+    "Id": "P-047",
+    "Name": "Enes \u015Eim\u015Fek",
+    "Sector": "Oyun",
+    "Title": "Oyun Motoru Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 93
+  },
+  {
+    "Id": "P-048",
+    "Name": "Sude Polat",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "S\u0131zma Testi Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 61
+  },
+  {
+    "Id": "P-049",
+    "Name": "\u0130layda \u00D6zdemir",
+    "Sector": "Backend",
+    "Title": "API Mimar\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 22
+  },
+  {
+    "Id": "P-050",
+    "Name": "G\u00F6rkem Tekin",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "IoT Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 10
+  },
+  {
+    "Id": "P-051",
+    "Name": "Ay\u015Fe Kurt",
+    "Sector": "Yapay Zeka",
+    "Title": "Veri Bilimci",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 95
+  },
+  {
+    "Id": "P-052",
+    "Name": "Mehmet Y\u0131ld\u0131z",
+    "Sector": "Oyun",
+    "Title": "Grafik Programc\u0131s\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 76
+  },
+  {
+    "Id": "P-053",
+    "Name": "Zeynep Arslan",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "SOC Lideri",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 81
+  },
+  {
+    "Id": "P-054",
+    "Name": "Can Karaca",
+    "Sector": "Backend",
+    "Title": "Da\u011F\u0131t\u0131k Sistem Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 6
+  },
+  {
+    "Id": "P-055",
+    "Name": "Hande Ta\u015F",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "RTOS M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 25
+  },
+  {
+    "Id": "P-056",
+    "Name": "Ceren Aksoy",
+    "Sector": "Yapay Zeka",
+    "Title": "ML M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 83
+  },
+  {
+    "Id": "P-057",
+    "Name": "Defne \u00C7elik",
+    "Sector": "Oyun",
+    "Title": "Oyun Motoru Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 27
+  },
+  {
+    "Id": "P-058",
+    "Name": "Ezgi Yavuz",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "S\u0131zma Testi Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 85
+  },
+  {
+    "Id": "P-059",
+    "Name": "Asl\u0131 Keskin",
+    "Sector": "Backend",
+    "Title": "API Mimar\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 14
+  },
+  {
+    "Id": "P-060",
+    "Name": "B\u00FC\u015Fra Do\u011Fan",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "IoT Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 71
+  },
+  {
+    "Id": "P-061",
+    "Name": "Ahmet Demir",
+    "Sector": "Yapay Zeka",
+    "Title": "Veri Bilimci",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 31
+  },
+  {
+    "Id": "P-062",
+    "Name": "Emre Ko\u00E7",
+    "Sector": "Oyun",
+    "Title": "Grafik Programc\u0131s\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 27
+  },
+  {
+    "Id": "P-063",
+    "Name": "Elif \u00D6zkan",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "SOC Lideri",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 64
+  },
+  {
+    "Id": "P-064",
+    "Name": "Burak G\u00FCne\u015F",
+    "Sector": "Backend",
+    "Title": "Da\u011F\u0131t\u0131k Sistem Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 68
+  },
+  {
+    "Id": "P-065",
+    "Name": "Selin Y\u0131lmaz",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "RTOS M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 85
+  },
+  {
+    "Id": "P-066",
+    "Name": "Caner Erdo\u011Fan",
+    "Sector": "Yapay Zeka",
+    "Title": "ML M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 24
+  },
+  {
+    "Id": "P-067",
+    "Name": "Merve Kaplan",
+    "Sector": "Oyun",
+    "Title": "Oyun Motoru Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 76
+  },
+  {
+    "Id": "P-068",
+    "Name": "Kerem \u015Eahin",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "S\u0131zma Testi Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 21
+  },
+  {
+    "Id": "P-069",
+    "Name": "Deniz Ayd\u0131n",
+    "Sector": "Backend",
+    "Title": "API Mimar\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 61
+  },
+  {
+    "Id": "P-070",
+    "Name": "Ece Korkmaz",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "IoT Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 43
+  },
+  {
+    "Id": "P-071",
+    "Name": "Kaan \u00C7etin",
+    "Sector": "Yapay Zeka",
+    "Title": "Veri Bilimci",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 55
+  },
+  {
+    "Id": "P-072",
+    "Name": "\u0130rem \u015Eim\u015Fek",
+    "Sector": "Oyun",
+    "Title": "Grafik Programc\u0131s\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 8
+  },
+  {
+    "Id": "P-073",
+    "Name": "Tolga Polat",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "SOC Lideri",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 41
+  },
+  {
+    "Id": "P-074",
+    "Name": "Buse \u00D6zdemir",
+    "Sector": "Backend",
+    "Title": "Da\u011F\u0131t\u0131k Sistem Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 78
+  },
+  {
+    "Id": "P-075",
+    "Name": "Onur Tekin",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "RTOS M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 21
+  },
+  {
+    "Id": "P-076",
+    "Name": "Dilara Kurt",
+    "Sector": "Yapay Zeka",
+    "Title": "ML M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 89
+  },
+  {
+    "Id": "P-077",
+    "Name": "Mert Y\u0131ld\u0131z",
+    "Sector": "Oyun",
+    "Title": "Oyun Motoru Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 43
+  },
+  {
+    "Id": "P-078",
+    "Name": "O\u011Fuzhan Arslan",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "S\u0131zma Testi Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 60
+  },
+  {
+    "Id": "P-079",
+    "Name": "Seda Karaca",
+    "Sector": "Backend",
+    "Title": "API Mimar\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 82
+  },
+  {
+    "Id": "P-080",
+    "Name": "Hakan Ta\u015F",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "IoT Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 70
+  },
+  {
+    "Id": "P-081",
+    "Name": "Gamze Aksoy",
+    "Sector": "Yapay Zeka",
+    "Title": "Veri Bilimci",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 30
+  },
+  {
+    "Id": "P-082",
+    "Name": "Alperen \u00C7elik",
+    "Sector": "Oyun",
+    "Title": "Grafik Programc\u0131s\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 95
+  },
+  {
+    "Id": "P-083",
+    "Name": "Nisa Yavuz",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "SOC Lideri",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 61
+  },
+  {
+    "Id": "P-084",
+    "Name": "Bar\u0131\u015F Keskin",
+    "Sector": "Backend",
+    "Title": "Da\u011F\u0131t\u0131k Sistem Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 90
+  },
+  {
+    "Id": "P-085",
+    "Name": "Sinan Do\u011Fan",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "RTOS M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 18
+  },
+  {
+    "Id": "P-086",
+    "Name": "Furkan Demir",
+    "Sector": "Yapay Zeka",
+    "Title": "ML M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 91
+  },
+  {
+    "Id": "P-087",
+    "Name": "Gizem Ko\u00E7",
+    "Sector": "Oyun",
+    "Title": "Oyun Motoru Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 31
+  },
+  {
+    "Id": "P-088",
+    "Name": "Yusuf \u00D6zkan",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "S\u0131zma Testi Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 11
+  },
+  {
+    "Id": "P-089",
+    "Name": "Melis G\u00FCne\u015F",
+    "Sector": "Backend",
+    "Title": "API Mimar\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 74
+  },
+  {
+    "Id": "P-090",
+    "Name": "Taha Y\u0131lmaz",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "IoT Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 88
+  },
+  {
+    "Id": "P-091",
+    "Name": "Asl\u0131han Erdo\u011Fan",
+    "Sector": "Yapay Zeka",
+    "Title": "Veri Bilimci",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 79
+  },
+  {
+    "Id": "P-092",
+    "Name": "Batuhan Kaplan",
+    "Sector": "Oyun",
+    "Title": "Grafik Programc\u0131s\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 66
+  },
+  {
+    "Id": "P-093",
+    "Name": "Ebrar \u015Eahin",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "SOC Lideri",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 18
+  },
+  {
+    "Id": "P-094",
+    "Name": "Serkan Ayd\u0131n",
+    "Sector": "Backend",
+    "Title": "Da\u011F\u0131t\u0131k Sistem Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 37
+  },
+  {
+    "Id": "P-095",
+    "Name": "Arda Korkmaz",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "RTOS M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 95
+  },
+  {
+    "Id": "P-096",
+    "Name": "Beyza \u00C7etin",
+    "Sector": "Yapay Zeka",
+    "Title": "ML M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 10
+  },
+  {
+    "Id": "P-097",
+    "Name": "Enes \u015Eim\u015Fek",
+    "Sector": "Oyun",
+    "Title": "Oyun Motoru Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 22
+  },
+  {
+    "Id": "P-098",
+    "Name": "Sude Polat",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "S\u0131zma Testi Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 85
+  },
+  {
+    "Id": "P-099",
+    "Name": "\u0130layda \u00D6zdemir",
+    "Sector": "Backend",
+    "Title": "API Mimar\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 40
+  },
+  {
+    "Id": "P-100",
+    "Name": "G\u00F6rkem Tekin",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "IoT Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 33
+  },
+  {
+    "Id": "P-101",
+    "Name": "Ay\u015Fe Kurt",
+    "Sector": "Yapay Zeka",
+    "Title": "Veri Bilimci",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 31
+  },
+  {
+    "Id": "P-102",
+    "Name": "Mehmet Y\u0131ld\u0131z",
+    "Sector": "Oyun",
+    "Title": "Grafik Programc\u0131s\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 75
+  },
+  {
+    "Id": "P-103",
+    "Name": "Zeynep Arslan",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "SOC Lideri",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 95
+  },
+  {
+    "Id": "P-104",
+    "Name": "Can Karaca",
+    "Sector": "Backend",
+    "Title": "Da\u011F\u0131t\u0131k Sistem Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 74
+  },
+  {
+    "Id": "P-105",
+    "Name": "Hande Ta\u015F",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "RTOS M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 51
+  },
+  {
+    "Id": "P-106",
+    "Name": "Ceren Aksoy",
+    "Sector": "Yapay Zeka",
+    "Title": "ML M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 91
+  },
+  {
+    "Id": "P-107",
+    "Name": "Defne \u00C7elik",
+    "Sector": "Oyun",
+    "Title": "Oyun Motoru Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 38
+  },
+  {
+    "Id": "P-108",
+    "Name": "Ezgi Yavuz",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "S\u0131zma Testi Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 6
+  },
+  {
+    "Id": "P-109",
+    "Name": "Asl\u0131 Keskin",
+    "Sector": "Backend",
+    "Title": "API Mimar\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 80
+  },
+  {
+    "Id": "P-110",
+    "Name": "B\u00FC\u015Fra Do\u011Fan",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "IoT Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 31
+  },
+  {
+    "Id": "P-111",
+    "Name": "Ahmet Demir",
+    "Sector": "Yapay Zeka",
+    "Title": "Veri Bilimci",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 43
+  },
+  {
+    "Id": "P-112",
+    "Name": "Emre Ko\u00E7",
+    "Sector": "Oyun",
+    "Title": "Grafik Programc\u0131s\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 63
+  },
+  {
+    "Id": "P-113",
+    "Name": "Elif \u00D6zkan",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "SOC Lideri",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 7
+  },
+  {
+    "Id": "P-114",
+    "Name": "Burak G\u00FCne\u015F",
+    "Sector": "Backend",
+    "Title": "Da\u011F\u0131t\u0131k Sistem Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 39
+  },
+  {
+    "Id": "P-115",
+    "Name": "Selin Y\u0131lmaz",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "RTOS M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 45
+  },
+  {
+    "Id": "P-116",
+    "Name": "Caner Erdo\u011Fan",
+    "Sector": "Yapay Zeka",
+    "Title": "ML M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 32
+  },
+  {
+    "Id": "P-117",
+    "Name": "Merve Kaplan",
+    "Sector": "Oyun",
+    "Title": "Oyun Motoru Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 62
+  },
+  {
+    "Id": "P-118",
+    "Name": "Kerem \u015Eahin",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "S\u0131zma Testi Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 69
+  },
+  {
+    "Id": "P-119",
+    "Name": "Deniz Ayd\u0131n",
+    "Sector": "Backend",
+    "Title": "API Mimar\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 53
+  },
+  {
+    "Id": "P-120",
+    "Name": "Ece Korkmaz",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "IoT Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 90
+  },
+  {
+    "Id": "P-121",
+    "Name": "Kaan \u00C7etin",
+    "Sector": "Yapay Zeka",
+    "Title": "Veri Bilimci",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 88
+  },
+  {
+    "Id": "P-122",
+    "Name": "\u0130rem \u015Eim\u015Fek",
+    "Sector": "Oyun",
+    "Title": "Grafik Programc\u0131s\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 69
+  },
+  {
+    "Id": "P-123",
+    "Name": "Tolga Polat",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "SOC Lideri",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 43
+  },
+  {
+    "Id": "P-124",
+    "Name": "Buse \u00D6zdemir",
+    "Sector": "Backend",
+    "Title": "Da\u011F\u0131t\u0131k Sistem Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 68
+  },
+  {
+    "Id": "P-125",
+    "Name": "Onur Tekin",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "RTOS M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 60
+  },
+  {
+    "Id": "P-126",
+    "Name": "Dilara Kurt",
+    "Sector": "Yapay Zeka",
+    "Title": "ML M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 85
+  },
+  {
+    "Id": "P-127",
+    "Name": "Mert Y\u0131ld\u0131z",
+    "Sector": "Oyun",
+    "Title": "Oyun Motoru Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 85
+  },
+  {
+    "Id": "P-128",
+    "Name": "O\u011Fuzhan Arslan",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "S\u0131zma Testi Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 8
+  },
+  {
+    "Id": "P-129",
+    "Name": "Seda Karaca",
+    "Sector": "Backend",
+    "Title": "API Mimar\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 79
+  },
+  {
+    "Id": "P-130",
+    "Name": "Hakan Ta\u015F",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "IoT Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 15
+  },
+  {
+    "Id": "P-131",
+    "Name": "Gamze Aksoy",
+    "Sector": "Yapay Zeka",
+    "Title": "Veri Bilimci",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 71
+  },
+  {
+    "Id": "P-132",
+    "Name": "Alperen \u00C7elik",
+    "Sector": "Oyun",
+    "Title": "Grafik Programc\u0131s\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 53
+  },
+  {
+    "Id": "P-133",
+    "Name": "Nisa Yavuz",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "SOC Lideri",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 23
+  },
+  {
+    "Id": "P-134",
+    "Name": "Bar\u0131\u015F Keskin",
+    "Sector": "Backend",
+    "Title": "Da\u011F\u0131t\u0131k Sistem Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 52
+  },
+  {
+    "Id": "P-135",
+    "Name": "Sinan Do\u011Fan",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "RTOS M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 43
+  },
+  {
+    "Id": "P-136",
+    "Name": "Furkan Demir",
+    "Sector": "Yapay Zeka",
+    "Title": "ML M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 51
+  },
+  {
+    "Id": "P-137",
+    "Name": "Gizem Ko\u00E7",
+    "Sector": "Oyun",
+    "Title": "Oyun Motoru Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 95
+  },
+  {
+    "Id": "P-138",
+    "Name": "Yusuf \u00D6zkan",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "S\u0131zma Testi Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 82
+  },
+  {
+    "Id": "P-139",
+    "Name": "Melis G\u00FCne\u015F",
+    "Sector": "Backend",
+    "Title": "API Mimar\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 43
+  },
+  {
+    "Id": "P-140",
+    "Name": "Taha Y\u0131lmaz",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "IoT Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 22
+  },
+  {
+    "Id": "P-141",
+    "Name": "Asl\u0131han Erdo\u011Fan",
+    "Sector": "Yapay Zeka",
+    "Title": "Veri Bilimci",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 56
+  },
+  {
+    "Id": "P-142",
+    "Name": "Batuhan Kaplan",
+    "Sector": "Oyun",
+    "Title": "Grafik Programc\u0131s\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 29
+  },
+  {
+    "Id": "P-143",
+    "Name": "Ebrar \u015Eahin",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "SOC Lideri",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 45
+  },
+  {
+    "Id": "P-144",
+    "Name": "Serkan Ayd\u0131n",
+    "Sector": "Backend",
+    "Title": "Da\u011F\u0131t\u0131k Sistem Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 26
+  },
+  {
+    "Id": "P-145",
+    "Name": "Arda Korkmaz",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "RTOS M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 46
+  },
+  {
+    "Id": "P-146",
+    "Name": "Beyza \u00C7etin",
+    "Sector": "Yapay Zeka",
+    "Title": "ML M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 48
+  },
+  {
+    "Id": "P-147",
+    "Name": "Enes \u015Eim\u015Fek",
+    "Sector": "Oyun",
+    "Title": "Oyun Motoru Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 19
+  },
+  {
+    "Id": "P-148",
+    "Name": "Sude Polat",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "S\u0131zma Testi Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 63
+  },
+  {
+    "Id": "P-149",
+    "Name": "\u0130layda \u00D6zdemir",
+    "Sector": "Backend",
+    "Title": "API Mimar\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 74
+  },
+  {
+    "Id": "P-150",
+    "Name": "G\u00F6rkem Tekin",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "IoT Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 88
+  },
+  {
+    "Id": "P-151",
+    "Name": "Ay\u015Fe Kurt",
+    "Sector": "Yapay Zeka",
+    "Title": "Veri Bilimci",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 67
+  },
+  {
+    "Id": "P-152",
+    "Name": "Mehmet Y\u0131ld\u0131z",
+    "Sector": "Oyun",
+    "Title": "Grafik Programc\u0131s\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 43
+  },
+  {
+    "Id": "P-153",
+    "Name": "Zeynep Arslan",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "SOC Lideri",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 48
+  },
+  {
+    "Id": "P-154",
+    "Name": "Can Karaca",
+    "Sector": "Backend",
+    "Title": "Da\u011F\u0131t\u0131k Sistem Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 35
+  },
+  {
+    "Id": "P-155",
+    "Name": "Hande Ta\u015F",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "RTOS M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 46
+  },
+  {
+    "Id": "P-156",
+    "Name": "Ceren Aksoy",
+    "Sector": "Yapay Zeka",
+    "Title": "ML M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 41
+  },
+  {
+    "Id": "P-157",
+    "Name": "Defne \u00C7elik",
+    "Sector": "Oyun",
+    "Title": "Oyun Motoru Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 58
+  },
+  {
+    "Id": "P-158",
+    "Name": "Ezgi Yavuz",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "S\u0131zma Testi Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 35
+  },
+  {
+    "Id": "P-159",
+    "Name": "Asl\u0131 Keskin",
+    "Sector": "Backend",
+    "Title": "API Mimar\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 30
+  },
+  {
+    "Id": "P-160",
+    "Name": "B\u00FC\u015Fra Do\u011Fan",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "IoT Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 18
+  },
+  {
+    "Id": "P-161",
+    "Name": "Ahmet Demir",
+    "Sector": "Yapay Zeka",
+    "Title": "Veri Bilimci",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 62
+  },
+  {
+    "Id": "P-162",
+    "Name": "Emre Ko\u00E7",
+    "Sector": "Oyun",
+    "Title": "Grafik Programc\u0131s\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 9
+  },
+  {
+    "Id": "P-163",
+    "Name": "Elif \u00D6zkan",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "SOC Lideri",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 34
+  },
+  {
+    "Id": "P-164",
+    "Name": "Burak G\u00FCne\u015F",
+    "Sector": "Backend",
+    "Title": "Da\u011F\u0131t\u0131k Sistem Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 23
+  },
+  {
+    "Id": "P-165",
+    "Name": "Selin Y\u0131lmaz",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "RTOS M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 69
+  },
+  {
+    "Id": "P-166",
+    "Name": "Caner Erdo\u011Fan",
+    "Sector": "Yapay Zeka",
+    "Title": "ML M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 56
+  },
+  {
+    "Id": "P-167",
+    "Name": "Merve Kaplan",
+    "Sector": "Oyun",
+    "Title": "Oyun Motoru Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 86
+  },
+  {
+    "Id": "P-168",
+    "Name": "Kerem \u015Eahin",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "S\u0131zma Testi Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 44
+  },
+  {
+    "Id": "P-169",
+    "Name": "Deniz Ayd\u0131n",
+    "Sector": "Backend",
+    "Title": "API Mimar\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 50
+  },
+  {
+    "Id": "P-170",
+    "Name": "Ece Korkmaz",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "IoT Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 92
+  },
+  {
+    "Id": "P-171",
+    "Name": "Kaan \u00C7etin",
+    "Sector": "Yapay Zeka",
+    "Title": "Veri Bilimci",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 89
+  },
+  {
+    "Id": "P-172",
+    "Name": "\u0130rem \u015Eim\u015Fek",
+    "Sector": "Oyun",
+    "Title": "Grafik Programc\u0131s\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 33
+  },
+  {
+    "Id": "P-173",
+    "Name": "Tolga Polat",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "SOC Lideri",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 76
+  },
+  {
+    "Id": "P-174",
+    "Name": "Buse \u00D6zdemir",
+    "Sector": "Backend",
+    "Title": "Da\u011F\u0131t\u0131k Sistem Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 30
+  },
+  {
+    "Id": "P-175",
+    "Name": "Onur Tekin",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "RTOS M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 35
+  },
+  {
+    "Id": "P-176",
+    "Name": "Dilara Kurt",
+    "Sector": "Yapay Zeka",
+    "Title": "ML M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 37
+  },
+  {
+    "Id": "P-177",
+    "Name": "Mert Y\u0131ld\u0131z",
+    "Sector": "Oyun",
+    "Title": "Oyun Motoru Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 62
+  },
+  {
+    "Id": "P-178",
+    "Name": "O\u011Fuzhan Arslan",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "S\u0131zma Testi Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 46
+  },
+  {
+    "Id": "P-179",
+    "Name": "Seda Karaca",
+    "Sector": "Backend",
+    "Title": "API Mimar\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 93
+  },
+  {
+    "Id": "P-180",
+    "Name": "Hakan Ta\u015F",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "IoT Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 24
+  },
+  {
+    "Id": "P-181",
+    "Name": "Gamze Aksoy",
+    "Sector": "Yapay Zeka",
+    "Title": "Veri Bilimci",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 44
+  },
+  {
+    "Id": "P-182",
+    "Name": "Alperen \u00C7elik",
+    "Sector": "Oyun",
+    "Title": "Grafik Programc\u0131s\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 25
+  },
+  {
+    "Id": "P-183",
+    "Name": "Nisa Yavuz",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "SOC Lideri",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 15
+  },
+  {
+    "Id": "P-184",
+    "Name": "Bar\u0131\u015F Keskin",
+    "Sector": "Backend",
+    "Title": "Da\u011F\u0131t\u0131k Sistem Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 16
+  },
+  {
+    "Id": "P-185",
+    "Name": "Sinan Do\u011Fan",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "RTOS M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 15
+  },
+  {
+    "Id": "P-186",
+    "Name": "Furkan Demir",
+    "Sector": "Yapay Zeka",
+    "Title": "ML M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 67
+  },
+  {
+    "Id": "P-187",
+    "Name": "Gizem Ko\u00E7",
+    "Sector": "Oyun",
+    "Title": "Oyun Motoru Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 26
+  },
+  {
+    "Id": "P-188",
+    "Name": "Yusuf \u00D6zkan",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "S\u0131zma Testi Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 21
+  },
+  {
+    "Id": "P-189",
+    "Name": "Melis G\u00FCne\u015F",
+    "Sector": "Backend",
+    "Title": "API Mimar\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 72
+  },
+  {
+    "Id": "P-190",
+    "Name": "Taha Y\u0131lmaz",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "IoT Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 15
+  },
+  {
+    "Id": "P-191",
+    "Name": "Asl\u0131han Erdo\u011Fan",
+    "Sector": "Yapay Zeka",
+    "Title": "Veri Bilimci",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 81
+  },
+  {
+    "Id": "P-192",
+    "Name": "Batuhan Kaplan",
+    "Sector": "Oyun",
+    "Title": "Grafik Programc\u0131s\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 19
+  },
+  {
+    "Id": "P-193",
+    "Name": "Ebrar \u015Eahin",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "SOC Lideri",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 68
+  },
+  {
+    "Id": "P-194",
+    "Name": "Serkan Ayd\u0131n",
+    "Sector": "Backend",
+    "Title": "Da\u011F\u0131t\u0131k Sistem Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 67
+  },
+  {
+    "Id": "P-195",
+    "Name": "Arda Korkmaz",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "RTOS M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 76
+  },
+  {
+    "Id": "P-196",
+    "Name": "Beyza \u00C7etin",
+    "Sector": "Yapay Zeka",
+    "Title": "ML M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 16
+  },
+  {
+    "Id": "P-197",
+    "Name": "Enes \u015Eim\u015Fek",
+    "Sector": "Oyun",
+    "Title": "Oyun Motoru Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 26
+  },
+  {
+    "Id": "P-198",
+    "Name": "Sude Polat",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "S\u0131zma Testi Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 10
+  },
+  {
+    "Id": "P-199",
+    "Name": "\u0130layda \u00D6zdemir",
+    "Sector": "Backend",
+    "Title": "API Mimar\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 53
+  },
+  {
+    "Id": "P-200",
+    "Name": "G\u00F6rkem Tekin",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "IoT Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 85
+  },
+  {
+    "Id": "P-201",
+    "Name": "Ay\u015Fe Kurt",
+    "Sector": "Yapay Zeka",
+    "Title": "Veri Bilimci",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 58
+  },
+  {
+    "Id": "P-202",
+    "Name": "Mehmet Y\u0131ld\u0131z",
+    "Sector": "Oyun",
+    "Title": "Grafik Programc\u0131s\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 71
+  },
+  {
+    "Id": "P-203",
+    "Name": "Zeynep Arslan",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "SOC Lideri",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 16
+  },
+  {
+    "Id": "P-204",
+    "Name": "Can Karaca",
+    "Sector": "Backend",
+    "Title": "Da\u011F\u0131t\u0131k Sistem Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 77
+  },
+  {
+    "Id": "P-205",
+    "Name": "Hande Ta\u015F",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "RTOS M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 94
+  },
+  {
+    "Id": "P-206",
+    "Name": "Ceren Aksoy",
+    "Sector": "Yapay Zeka",
+    "Title": "ML M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 37
+  },
+  {
+    "Id": "P-207",
+    "Name": "Defne \u00C7elik",
+    "Sector": "Oyun",
+    "Title": "Oyun Motoru Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 63
+  },
+  {
+    "Id": "P-208",
+    "Name": "Ezgi Yavuz",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "S\u0131zma Testi Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 21
+  },
+  {
+    "Id": "P-209",
+    "Name": "Asl\u0131 Keskin",
+    "Sector": "Backend",
+    "Title": "API Mimar\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 4
+  },
+  {
+    "Id": "P-210",
+    "Name": "B\u00FC\u015Fra Do\u011Fan",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "IoT Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 12
+  },
+  {
+    "Id": "P-211",
+    "Name": "Ahmet Demir",
+    "Sector": "Yapay Zeka",
+    "Title": "Veri Bilimci",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 74
+  },
+  {
+    "Id": "P-212",
+    "Name": "Emre Ko\u00E7",
+    "Sector": "Oyun",
+    "Title": "Grafik Programc\u0131s\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 45
+  },
+  {
+    "Id": "P-213",
+    "Name": "Elif \u00D6zkan",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "SOC Lideri",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 15
+  },
+  {
+    "Id": "P-214",
+    "Name": "Burak G\u00FCne\u015F",
+    "Sector": "Backend",
+    "Title": "Da\u011F\u0131t\u0131k Sistem Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 37
+  },
+  {
+    "Id": "P-215",
+    "Name": "Selin Y\u0131lmaz",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "RTOS M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 10
+  },
+  {
+    "Id": "P-216",
+    "Name": "Caner Erdo\u011Fan",
+    "Sector": "Yapay Zeka",
+    "Title": "ML M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 70
+  },
+  {
+    "Id": "P-217",
+    "Name": "Merve Kaplan",
+    "Sector": "Oyun",
+    "Title": "Oyun Motoru Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 40
+  },
+  {
+    "Id": "P-218",
+    "Name": "Kerem \u015Eahin",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "S\u0131zma Testi Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 90
+  },
+  {
+    "Id": "P-219",
+    "Name": "Deniz Ayd\u0131n",
+    "Sector": "Backend",
+    "Title": "API Mimar\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 22
+  },
+  {
+    "Id": "P-220",
+    "Name": "Ece Korkmaz",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "IoT Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 11
+  },
+  {
+    "Id": "P-221",
+    "Name": "Kaan \u00C7etin",
+    "Sector": "Yapay Zeka",
+    "Title": "Veri Bilimci",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 5
+  },
+  {
+    "Id": "P-222",
+    "Name": "\u0130rem \u015Eim\u015Fek",
+    "Sector": "Oyun",
+    "Title": "Grafik Programc\u0131s\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 33
+  },
+  {
+    "Id": "P-223",
+    "Name": "Tolga Polat",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "SOC Lideri",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 68
+  },
+  {
+    "Id": "P-224",
+    "Name": "Buse \u00D6zdemir",
+    "Sector": "Backend",
+    "Title": "Da\u011F\u0131t\u0131k Sistem Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 67
+  },
+  {
+    "Id": "P-225",
+    "Name": "Onur Tekin",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "RTOS M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 38
+  },
+  {
+    "Id": "P-226",
+    "Name": "Dilara Kurt",
+    "Sector": "Yapay Zeka",
+    "Title": "ML M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 15
+  },
+  {
+    "Id": "P-227",
+    "Name": "Mert Y\u0131ld\u0131z",
+    "Sector": "Oyun",
+    "Title": "Oyun Motoru Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 74
+  },
+  {
+    "Id": "P-228",
+    "Name": "O\u011Fuzhan Arslan",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "S\u0131zma Testi Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 61
+  },
+  {
+    "Id": "P-229",
+    "Name": "Seda Karaca",
+    "Sector": "Backend",
+    "Title": "API Mimar\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 12
+  },
+  {
+    "Id": "P-230",
+    "Name": "Hakan Ta\u015F",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "IoT Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 50
+  },
+  {
+    "Id": "P-231",
+    "Name": "Gamze Aksoy",
+    "Sector": "Yapay Zeka",
+    "Title": "Veri Bilimci",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 22
+  },
+  {
+    "Id": "P-232",
+    "Name": "Alperen \u00C7elik",
+    "Sector": "Oyun",
+    "Title": "Grafik Programc\u0131s\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 15
+  },
+  {
+    "Id": "P-233",
+    "Name": "Nisa Yavuz",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "SOC Lideri",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 56
+  },
+  {
+    "Id": "P-234",
+    "Name": "Bar\u0131\u015F Keskin",
+    "Sector": "Backend",
+    "Title": "Da\u011F\u0131t\u0131k Sistem Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 88
+  },
+  {
+    "Id": "P-235",
+    "Name": "Sinan Do\u011Fan",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "RTOS M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 12
+  },
+  {
+    "Id": "P-236",
+    "Name": "Furkan Demir",
+    "Sector": "Yapay Zeka",
+    "Title": "ML M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 61
+  },
+  {
+    "Id": "P-237",
+    "Name": "Gizem Ko\u00E7",
+    "Sector": "Oyun",
+    "Title": "Oyun Motoru Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 68
+  },
+  {
+    "Id": "P-238",
+    "Name": "Yusuf \u00D6zkan",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "S\u0131zma Testi Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 13
+  },
+  {
+    "Id": "P-239",
+    "Name": "Melis G\u00FCne\u015F",
+    "Sector": "Backend",
+    "Title": "API Mimar\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 33
+  },
+  {
+    "Id": "P-240",
+    "Name": "Taha Y\u0131lmaz",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "IoT Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 17
+  },
+  {
+    "Id": "P-241",
+    "Name": "Asl\u0131han Erdo\u011Fan",
+    "Sector": "Yapay Zeka",
+    "Title": "Veri Bilimci",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 74
+  },
+  {
+    "Id": "P-242",
+    "Name": "Batuhan Kaplan",
+    "Sector": "Oyun",
+    "Title": "Grafik Programc\u0131s\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 8
+  },
+  {
+    "Id": "P-243",
+    "Name": "Ebrar \u015Eahin",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "SOC Lideri",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 9
+  },
+  {
+    "Id": "P-244",
+    "Name": "Serkan Ayd\u0131n",
+    "Sector": "Backend",
+    "Title": "Da\u011F\u0131t\u0131k Sistem Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 21
+  },
+  {
+    "Id": "P-245",
+    "Name": "Arda Korkmaz",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "RTOS M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 63
+  },
+  {
+    "Id": "P-246",
+    "Name": "Beyza \u00C7etin",
+    "Sector": "Yapay Zeka",
+    "Title": "ML M\u00FChendisi",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 37
+  },
+  {
+    "Id": "P-247",
+    "Name": "Enes \u015Eim\u015Fek",
+    "Sector": "Oyun",
+    "Title": "Oyun Motoru Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 69
+  },
+  {
+    "Id": "P-248",
+    "Name": "Sude Polat",
+    "Sector": "Siber G\u00FCvenlik",
+    "Title": "S\u0131zma Testi Uzman\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 77
+  },
+  {
+    "Id": "P-249",
+    "Name": "\u0130layda \u00D6zdemir",
+    "Sector": "Backend",
+    "Title": "API Mimar\u0131",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 61
+  },
+  {
+    "Id": "P-250",
+    "Name": "G\u00F6rkem Tekin",
+    "Sector": "G\u00F6m\u00FCl\u00FC",
+    "Title": "IoT Geli\u015Ftirici",
+    "ProgrammingLanguages": [
+      "C#",
+      "Python"
+    ],
+    "Organizations": [
+      "\u0130M\u00DC Bilgisayar Kul\u00FCb\u00FC"
+    ],
+    "NeighborIds": [],
+    "FollowerCount": 93
+  }
+]
